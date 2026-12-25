@@ -29,3 +29,8 @@ docs/REPRODUCIBILITY.md              manuscript table/figure → script mapping 
 ## Citation / licence
 
 See `CITATION.cff`. Code: MIT (authors may change before release). WIT3/IWSLT data is under its own licence.
+
+
+## Paper v2 (Dec 2026)
+
+Code and outputs for the revised manuscript (LARES-D, re-implemented baselines, two independent runs) are on the `paper-v2` branch; see `docs/PAPER_V2.md`.

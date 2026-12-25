@@ -1,0 +1,12 @@
+D:\lares-repro\lares-repro\scripts\train_cls_head.py:9: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(sys.argv[1], map_location="cpu"); vocab = Vocab(ck["itos"])
+Traceback (most recent call last):
+  File "D:\lares-repro\lares-repro\scripts\train_cls_head.py", line 25, in <module>
+    j = p[b:b + 256]; loss = F.cross_entropy(F.dropout(head(X[j]), 0.0), y[j], weight=w)
+  File "<HOME>\AppData\Local\anaconda3\envs\facegpu\lib\site-packages\torch\nn\functional.py", line 3479, in cross_entropy
+    return torch._C._nn.cross_entropy_loss(
+RuntimeError: expected scalar type Long but found Int
+D:\lares-repro\lares-repro\scripts\train_cls_head.py:9: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(sys.argv[1], map_location="cpu"); vocab = Vocab(ck["itos"])
+best epoch 21 valid acc 0.997 macroF1 0.958 balanced 0.955
+saved runs/cls_head_v2.pt

@@ -1,0 +1,14 @@
+averaged 4 -> runs/lares_avg.pt
+averaged 4 -> runs/waitk3_avg.pt
+LARES: decoded 886 sentences in 119s
+LARES: latency 294 ms/sent, AL_CA 815 ms
+wrote results/sys/LARES.json
+LARES_offline: decoded 886 sentences in 24s
+LARES_offline: latency 78 ms/sent, AL_CA 5678 ms
+wrote results/sys/LARES_offline.json
+WaitK3: decoded 886 sentences in 9s
+WaitK3: latency 50 ms/sent, AL_CA 401 ms
+wrote results/sys/WaitK3.json
+LARES_noDA: decoded 886 sentences in 122s
+wrote results/sys/LARES_noDA.json
+ALLDONE

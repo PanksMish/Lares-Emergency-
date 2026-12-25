@@ -1,0 +1,7 @@
+params 8.20M  vocab 10148  device cpu  resume step 0 (0.0 min)
+== epoch 1 step 90 valid_nll 2.362 ppl 10.6
+ep 1.10 step 100 mt 0.353 lr 1.00e-04 tok/s 1013 min 3.8
+== epoch 2 step 180 valid_nll 2.362 ppl 10.6
+ep 2.21 step 200 mt 0.663 lr 1.00e-04 tok/s 883 min 7.5
+== epoch 2 step 270 valid_nll 2.366 ppl 10.7
+saved runs/prefix_da.pt steps 270 minutes 10.5

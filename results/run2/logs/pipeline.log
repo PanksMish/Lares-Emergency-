@@ -1,0 +1,112 @@
+LARES: decoded 886 sentences in 230s
+LARES: latency 635 ms/sent, AL_CA 858 ms
+wrote results/sys/LARES.json
+LARES_offline: decoded 886 sentences in 40s
+LARES_offline: latency 112 ms/sent, AL_CA 5712 ms
+wrote results/sys/LARES_offline.json
+WaitK3: decoded 886 sentences in 10s
+WaitK3: latency 87 ms/sent, AL_CA 635 ms
+wrote results/sys/WaitK3.json
+Retrans: decoded 886 sentences in 435s
+Retrans: latency 1965 ms/sent, AL_CA 1561 ms
+wrote results/sys/Retrans.json
+Abl_chunk: decoded 886 sentences in 240s
+wrote results/sys/Abl_chunk.json
+Abl_prefix: decoded 886 sentences in 203s
+wrote results/sys/Abl_prefix.json
+Abl_prefix_da: decoded 886 sentences in 238s
+wrote results/sys/Abl_prefix_da.json
+LARES_noDA: decoded 886 sentences in 246s
+wrote results/sys/LARES_noDA.json
+LARES_randDA: decoded 886 sentences in 224s
+wrote results/sys/LARES_randDA.json
+# Reproduction results
+
+## Table 3 analogue — IWSLT'14 TED De→En test (random sample, lower-cased SacreBLEU 13a)
+
+| System | BLEU [95% CI] | METEOR | TER | chrF | Latency ms/sent | Params M | FP32 / FP16 MB | AL | AP | AL_CA ms | FR % | p vs LARES |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Wait-3, unidirectional encoder (STACL / SimulEval analogue) | 19.6 [18.3, 21.0] | 49.4 | 71.1 | 43.3 | 87 | 8.2 | 31.3 / 15.6 | 2.10 | 0.63 | 635 | 0.0 | 0.0001 |
+| Offline model + 0.5 s chunk wrapper (EdgeFormer / MobileNMT mode) | 24.8 [23.3, 26.4] | 54.4 | 60.5 | 48.0 | 1965 | 8.2 | 31.3 / 15.6 | 6.40 | 0.74 | 1561 | 90.2 | 1.0000 |
+| LARES (streaming) | 21.7 [20.4, 23.2] | 51.6 | 63.9 | 46.1 | 635 | 8.2 | 31.3 / 15.6 | 3.20 | 0.67 | 858 | 0.0 | – |
+| LARES (offline) | 24.3 [22.9, 25.8] | 54.1 | 61.5 | 47.6 | 112 | 8.2 | 31.3 / 15.6 | 22.98 | 1.00 | 5712 | 0.0 | 1.0000 |
+| + chunk-based decoding | 21.5 [20.2, 22.9] | 52.0 | 69.3 | 46.4 | – | 8.2 | 31.3 / 15.6 | 2.52 | 0.65 | – | 0.0 | 0.3242 |
+| + prefix stability | 22.3 [20.9, 23.8] | 52.2 | 63.1 | 46.0 | – | 8.2 | 31.3 / 15.6 | 3.29 | 0.67 | – | 0.0 | 0.9222 |
+| + domain adaptation | 22.1 [20.8, 23.6] | 52.2 | 64.0 | 46.1 | – | 8.2 | 31.3 / 15.6 | 3.20 | 0.67 | – | 0.0 | 0.8777 |
+| LARES without domain adaptation | 22.1 [20.6, 23.6] | 51.9 | 64.2 | 45.6 | – | 8.2 | 31.3 / 15.6 | 3.36 | 0.67 | – | 0.0 | 0.8155 |
+| LARES, random-subset fine-tune control | 22.0 [20.7, 23.4] | 52.2 | 63.7 | 46.3 | – | 8.2 | 31.3 / 15.6 | 3.11 | 0.66 | – | 0.0 | 0.7622 |
+
+n = 600 sentences. Latency: one sentence at a time, single thread, on this host's x86 CPU.
+
+### Values reported in the manuscript (Table 3)
+
+| System | BLEU | METEOR | TER | Latency ms | AL | AP | AL_CA ms |
+|---|---|---|---|---|---|---|---|
+| STACL | 25.2 | 41.6 | 61.5 | 350 | 4.2 | 0.68 | 1225 |
+| SimulEval | 23.5 | 38.8 | 64.2 | 400 | 3.8 | 0.67 | 1150 |
+| EdgeFormer | 29.8 | 49.1 | 57.8 | 210 | 2.9 | 0.62 | 830 |
+| MobileNMT | 19.4 | 32.0 | 70.3 | 104 | 1.5 | 0.55 | 430 |
+| DiG-SST | 31.8 | 52.6 | 54.1 | 230 | 2.7 | 0.61 | 790 |
+| LARES (streaming) | 35.6 | 58.4 | 49.6 | 170 | 2.1 | 0.58 | 610 |
+| LARES (offline) | 37.4 | 60.1 | 47.9 | 120 | 21.4 | 1.0 | 5410 |
+
+## Table 6 analogue — emergency-register subset of the test set (keyword-matched sentences)
+
+| System | BLEU [95% CI] | METEOR | TER | p vs LARES |
+|---|---|---|---|---|
+| Wait-3, unidirectional encoder (STACL / SimulEval analogue) | 16.3 [14.9, 17.7] | 46.0 | 74.5 | 0.0001 |
+| Offline model + 0.5 s chunk wrapper (EdgeFormer / MobileNMT mode) | 21.5 [19.9, 23.2] | 51.5 | 64.6 | 1.0000 |
+| LARES (streaming) | 19.4 [17.8, 21.0] | 50.4 | 67.0 | – |
+| LARES (offline) | 21.4 [19.7, 23.2] | 51.6 | 64.3 | 1.0000 |
+| LARES without domain adaptation | 19.1 [17.5, 20.7] | 49.4 | 68.0 | 0.2546 |
+| LARES, random-subset fine-tune control | 19.6 [18.0, 21.2] | 50.0 | 66.7 | 0.6555 |
+
+n = 308 sentences.
+
+## Hand-written emergency phrases (40 pairs, data/emergency_phrases.tsv)
+
+| System | BLEU | METEOR | AL |
+|---|---|---|---|
+| Wait-3, unidirectional encoder (STACL / SimulEval analogue) | 44.0 | 68.3 | 2.87 |
+| Offline model + 0.5 s chunk wrapper (EdgeFormer / MobileNMT mode) | 48.5 | 71.3 | 2.83 |
+| LARES (streaming) | 47.2 | 69.9 | 3.32 |
+| LARES (offline) | 44.6 | 68.9 | 7.30 |
+
+## Ablation (Fig. 3c analogue), cumulative
+
+| Stage | BLEU [95% CI] | Δ | AL | paper BLEU |
+|---|---|---|---|---|
+| Base: wait-3 | 19.6 [18.3, 21.0] |  | 2.10 | 24.1 |
+| + chunk-based decoding | 21.5 [20.2, 22.9] | +1.9 | 2.52 | 27.2 |
+| + prefix stability | 22.3 [20.9, 23.8] | +0.8 | 3.29 | 30.3 |
+| + domain adaptation | 22.1 [20.8, 23.6] | -0.2 | 3.20 | 32.8 |
+| + joint loss (LARES) | 21.7 [20.4, 23.2] | -0.4 | 3.20 | 35.6 |
+
+### Leave-one-out / controls
+
+| Variant | BLEU | Δ vs LARES |
+|---|---|---|
+| LARES without domain adaptation | 22.1 | +0.3 |
+| LARES, random-subset fine-tune control | 22.0 | +0.2 |
+| LARES without joint loss | 22.1 | +0.4 |
+
+## Classification head (vs keyword-derived labels; no human labels available)
+
+- natural distribution (random test sample): accuracy 97.2%, macro-F1 47.3%
+- class-balanced subset (30 per class): accuracy 31.3%, macro-F1 26.2%
+- per-class recall (all evaluated sentences): Medical 8%, Fire 35%, Disaster 13%, Police 25%, Neutral 100%
+- paper: 91.3% accuracy vs keyword labels; 88.8% accuracy / macro-F1 vs human labels
+
+## Example outputs (Table 4 analogue)
+
+| Source | Wait-3 | LARES | Reference |
+|---|---|---|---|
+| es gibt ein feuer in berlin . | there's a fire in berlin. | there's a fire in berlin. | there is a fire in berlin. |
+| wir haben ein gasleck im gebäude . | we have a gas gas on the building. | we have a gasleck in building. | we have a gas leak in the building. |
+| bitte verlassen sie sofort das gebäude . | please, please leave the building. | please, please leave the building. | please leave the building immediately. |
+| rufen sie einen krankenwagen . | call a car car. | do you call a hospital. | call an ambulance. |
+| wir brauchen sofort einen arzt . | we need a doctor immediately. | we need a doctor immediately. | we need a doctor immediately. |
+| die polizei ist auf dem weg . | the police is on the way. | the police is on the way. | the police are on their way. |
+| bleiben sie ruhig und folgen sie den anweisungen . | stay quiet and follow the anestructions. | keep her quiet and follow the instructions. | stay calm and follow the instructions. |
+| das wasser steigt sehr schnell . | the water is going to be very quickly. | the water goes very quickly. | the water is rising very fast. |
+figures written

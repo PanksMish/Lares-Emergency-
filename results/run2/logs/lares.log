@@ -1,0 +1,659 @@
+params 8.20M  vocab 10148  device cpu  resume step 0 (0.0 min)
+ep 0.06 step 100 mt 3.516 cls 0.993 lat -10.804 lr 3.00e-04 tok/s 959 min 3.5
+ep 0.13 step 200 mt 3.468 cls 0.947 lat -10.968 lr 3.00e-04 tok/s 960 min 6.9
+ep 0.19 step 300 mt 3.497 cls 0.957 lat -11.167 lr 3.00e-04 tok/s 984 min 10.2
+ep 0.26 step 400 mt 3.515 cls 0.706 lat -11.975 lr 3.00e-04 tok/s 949 min 13.8
+ep 0.32 step 500 mt 3.556 cls 0.640 lat -12.564 lr 3.00e-04 tok/s 902 min 17.4
+ep 0.39 step 600 mt 3.501 cls 0.509 lat -11.745 lr 3.00e-04 tok/s 994 min 20.7
+ep 0.45 step 700 mt 3.509 cls 0.439 lat -12.036 lr 3.00e-04 tok/s 952 min 24.2
+ep 0.52 step 800 mt 3.510 cls 0.387 lat -12.142 lr 3.00e-04 tok/s 1022 min 27.5
+ep 0.58 step 900 mt 3.460 cls 0.387 lat -11.483 lr 3.00e-04 tok/s 964 min 30.9
+ep 0.65 step 1000 mt 3.442 cls 0.463 lat -11.404 lr 3.00e-04 tok/s 949 min 34.4
+ep 0.72 step 1100 mt 3.481 cls 0.398 lat -11.688 lr 3.00e-04 tok/s 936 min 37.9
+ep 0.78 step 1200 mt 3.411 cls 0.354 lat -11.197 lr 3.00e-04 tok/s 914 min 41.5
+== epoch 0 step 1294 valid_nll 2.394 ppl 11.0
+saved runs/lares.pt steps 1294 minutes 45.1
+params 8.20M  vocab 10148  device cpu  resume step 1294 (45.1 min)
+ep 0.85 step 1300 mt 0.192 cls 0.017 lat -0.455 lr 3.00e-04 tok/s 817 min 45.3
+ep 0.91 step 1400 mt 3.480 cls 0.285 lat -12.044 lr 3.00e-04 tok/s 1091 min 48.4
+ep 0.98 step 1500 mt 3.434 cls 0.326 lat -11.882 lr 3.00e-04 tok/s 1166 min 51.2
+== epoch 1 step 1537 valid_nll 2.381 ppl 10.8
+ep 1.04 step 1600 mt 2.141 cls 0.154 lat -7.475 lr 3.00e-04 tok/s 1211 min 54.0
+ep 1.11 step 1700 mt 3.406 cls 0.292 lat -12.340 lr 3.00e-04 tok/s 1215 min 56.7
+ep 1.17 step 1800 mt 3.396 cls 0.336 lat -11.679 lr 3.00e-04 tok/s 1226 min 59.4
+ep 1.24 step 1900 mt 3.358 cls 0.283 lat -11.124 lr 3.00e-04 tok/s 1238 min 62.1
+ep 1.30 step 2000 mt 3.428 cls 0.256 lat -11.984 lr 3.00e-04 tok/s 1244 min 64.7
+ep 1.37 step 2100 mt 3.406 cls 0.278 lat -12.262 lr 3.00e-04 tok/s 1238 min 67.4
+ep 1.43 step 2200 mt 3.352 cls 0.264 lat -10.766 lr 3.00e-04 tok/s 1221 min 70.1
+ep 1.50 step 2300 mt 3.376 cls 0.329 lat -11.810 lr 3.00e-04 tok/s 1234 min 72.8
+ep 1.56 step 2400 mt 3.407 cls 0.249 lat -12.301 lr 3.00e-04 tok/s 1187 min 75.6
+ep 1.63 step 2500 mt 3.365 cls 0.246 lat -11.491 lr 3.00e-04 tok/s 1175 min 78.4
+ep 1.69 step 2600 mt 3.372 cls 0.247 lat -11.251 lr 3.00e-04 tok/s 1206 min 81.2
+ep 1.76 step 2700 mt 3.387 cls 0.192 lat -11.785 lr 3.00e-04 tok/s 1229 min 83.9
+ep 1.82 step 2800 mt 3.305 cls 0.257 lat -11.090 lr 3.00e-04 tok/s 1253 min 86.5
+ep 1.89 step 2900 mt 3.346 cls 0.231 lat -11.558 lr 3.00e-04 tok/s 1306 min 89.0
+ep 1.95 step 3000 mt 3.367 cls 0.202 lat -11.228 lr 3.00e-04 tok/s 1325 min 91.5
+== epoch 2 step 3074 valid_nll 2.302 ppl 10.0
+ep 2.02 step 3100 mt 0.852 cls 0.031 lat -2.826 lr 3.00e-04 tok/s 1361 min 94.0
+params 8.20M  vocab 10148  device cpu  resume step 3149 (95.2 min)
+ep 2.08 step 3200 mt 1.670 cls 0.106 lat -5.994 lr 3.00e-04 tok/s 1033 min 96.9
+ep 2.15 step 3300 mt 3.314 cls 0.159 lat -11.988 lr 3.00e-04 tok/s 1125 min 99.8
+ep 2.21 step 3400 mt 3.286 cls 0.158 lat -11.802 lr 3.00e-04 tok/s 1138 min 102.7
+ep 2.28 step 3500 mt 3.226 cls 0.130 lat -9.806 lr 3.00e-04 tok/s 1142 min 105.6
+ep 2.34 step 3600 mt 3.366 cls 0.193 lat -12.946 lr 3.00e-04 tok/s 1109 min 108.6
+ep 2.41 step 3700 mt 3.347 cls 0.207 lat -12.925 lr 3.00e-04 tok/s 1134 min 111.5
+ep 2.47 step 3800 mt 3.326 cls 0.176 lat -12.487 lr 3.00e-04 tok/s 1164 min 114.4
+ep 2.54 step 3900 mt 3.303 cls 0.144 lat -11.912 lr 3.00e-04 tok/s 1140 min 117.3
+ep 2.60 step 4000 mt 3.337 cls 0.208 lat -12.216 lr 3.00e-04 tok/s 1153 min 120.2
+ep 2.67 step 4100 mt 3.219 cls 0.167 lat -10.218 lr 3.00e-04 tok/s 1204 min 122.9
+ep 2.73 step 4200 mt 3.346 cls 0.155 lat -12.309 lr 3.00e-04 tok/s 1189 min 125.7
+ep 2.80 step 4300 mt 3.245 cls 0.177 lat -9.952 lr 3.00e-04 tok/s 1210 min 128.4
+ep 2.86 step 4400 mt 3.298 cls 0.175 lat -11.395 lr 3.00e-04 tok/s 1178 min 131.2
+ep 2.93 step 4500 mt 3.334 cls 0.203 lat -11.745 lr 3.00e-04 tok/s 1193 min 133.9
+ep 2.99 step 4600 mt 3.300 cls 0.185 lat -11.384 lr 3.00e-04 tok/s 1192 min 136.7
+== epoch 3 step 4611 valid_nll 2.233 ppl 9.3
+ep 3.06 step 4700 mt 2.862 cls 0.082 lat -9.791 lr 3.00e-04 tok/s 1205 min 139.5
+ep 3.12 step 4800 mt 3.210 cls 0.161 lat -10.906 lr 3.00e-04 tok/s 1199 min 142.3
+ep 3.19 step 4900 mt 3.231 cls 0.105 lat -11.055 lr 3.00e-04 tok/s 1155 min 145.1
+ep 3.25 step 5000 mt 3.248 cls 0.089 lat -11.554 lr 3.00e-04 tok/s 1196 min 147.9
+ep 3.32 step 5100 mt 3.281 cls 0.143 lat -12.215 lr 3.00e-04 tok/s 1204 min 150.6
+ep 3.38 step 5200 mt 3.262 cls 0.126 lat -12.448 lr 3.00e-04 tok/s 1187 min 153.4
+ep 3.45 step 5300 mt 3.253 cls 0.146 lat -12.097 lr 3.00e-04 tok/s 1174 min 156.2
+ep 3.51 step 5400 mt 3.189 cls 0.085 lat -10.851 lr 3.00e-04 tok/s 1194 min 159.0
+ep 3.58 step 5500 mt 3.256 cls 0.143 lat -11.951 lr 3.00e-04 tok/s 1172 min 161.8
+ep 3.64 step 5600 mt 3.279 cls 0.162 lat -12.378 lr 3.00e-04 tok/s 1207 min 164.5
+ep 3.71 step 5700 mt 3.252 cls 0.156 lat -11.858 lr 3.00e-04 tok/s 1173 min 167.4
+ep 3.77 step 5800 mt 3.257 cls 0.128 lat -12.340 lr 3.00e-04 tok/s 1183 min 170.2
+ep 3.84 step 5900 mt 3.220 cls 0.099 lat -11.327 lr 3.00e-04 tok/s 1166 min 173.0
+ep 3.90 step 6000 mt 3.223 cls 0.122 lat -11.036 lr 3.00e-04 tok/s 1151 min 175.8
+ep 3.97 step 6100 mt 3.209 cls 0.127 lat -10.958 lr 3.00e-04 tok/s 1166 min 178.7
+== epoch 4 step 6148 valid_nll 2.183 ppl 8.9
+ep 4.03 step 6200 mt 1.663 cls 0.056 lat -5.937 lr 3.00e-04 tok/s 1165 min 181.6
+ep 4.10 step 6300 mt 3.150 cls 0.101 lat -11.412 lr 3.00e-04 tok/s 1178 min 184.4
+ep 4.16 step 6400 mt 3.156 cls 0.079 lat -11.303 lr 3.00e-04 tok/s 1163 min 187.2
+ep 4.23 step 6500 mt 3.238 cls 0.093 lat -13.298 lr 3.00e-04 tok/s 1153 min 190.1
+ep 4.29 step 6600 mt 3.165 cls 0.117 lat -10.810 lr 3.00e-04 tok/s 1125 min 193.0
+ep 4.36 step 6700 mt 3.185 cls 0.106 lat -11.005 lr 3.00e-04 tok/s 1164 min 195.9
+ep 4.42 step 6800 mt 3.222 cls 0.107 lat -12.648 lr 3.00e-04 tok/s 1167 min 198.7
+ep 4.49 step 6900 mt 3.153 cls 0.120 lat -10.616 lr 3.00e-04 tok/s 1109 min 201.7
+ep 4.55 step 7000 mt 3.204 cls 0.122 lat -11.587 lr 3.00e-04 tok/s 1185 min 204.5
+ep 4.62 step 7100 mt 3.150 cls 0.081 lat -10.782 lr 3.00e-04 tok/s 1202 min 207.2
+ep 4.68 step 7200 mt 3.223 cls 0.120 lat -12.233 lr 3.00e-04 tok/s 1162 min 210.1
+ep 4.75 step 7300 mt 3.176 cls 0.114 lat -11.198 lr 3.00e-04 tok/s 1179 min 212.9
+ep 4.81 step 7400 mt 3.188 cls 0.115 lat -11.930 lr 3.00e-04 tok/s 1132 min 215.8
+ep 4.88 step 7500 mt 3.252 cls 0.138 lat -12.460 lr 3.00e-04 tok/s 1158 min 218.6
+ep 4.94 step 7600 mt 3.166 cls 0.122 lat -11.250 lr 3.00e-04 tok/s 1168 min 221.5
+== epoch 5 step 7685 valid_nll 2.138 ppl 8.5
+ep 5.01 step 7700 mt 0.471 cls 0.003 lat -1.937 lr 3.00e-04 tok/s 1147 min 224.4
+== epoch 5 step 7720 valid_nll 2.137 ppl 8.5
+saved runs/lares.pt steps 7720 minutes 225.1
+params 21.24M  vocab 10148  device cuda  resume step 0 (0.0 min)
+ep 0.10 step 100 mt 12.192 cls 1.445 lat -11.424 lr 1.26e-05 tok/s 28349 min 0.2
+ep 0.20 step 200 mt 8.231 cls 1.107 lat -13.038 lr 2.51e-05 tok/s 48460 min 0.3
+ep 0.30 step 300 mt 7.193 cls 1.114 lat -14.009 lr 3.76e-05 tok/s 45983 min 0.4
+Traceback (most recent call last):
+  File "D:\lares-repro\lares-repro\scripts\train.py", line 139, in <module>
+    scaler.scale(loss).backward(); scaler.unscale_(opt)
+  File "<HOME>\AppData\Local\anaconda3\envs\facegpu\lib\site-packages\torch\_tensor.py", line 581, in backward
+    torch.autograd.backward(
+  File "<HOME>\AppData\Local\anaconda3\envs\facegpu\lib\site-packages\torch\autograd\__init__.py", line 347, in backward
+    _engine_run_backward(
+  File "<HOME>\AppData\Local\anaconda3\envs\facegpu\lib\site-packages\torch\autograd\graph.py", line 825, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+RuntimeError: masked_scatter_: expected self and source to have same dtypes but got Half and Float
+params 21.24M  vocab 10148  device cuda  resume step 0 (0.0 min)
+ep 0.10 step 100 mt 12.192 cls 1.445 lat -11.424 lr 1.26e-05 tok/s 24675 min 0.2
+ep 0.20 step 200 mt 8.231 cls 1.107 lat -13.038 lr 2.51e-05 tok/s 26317 min 0.4
+ep 0.30 step 300 mt 7.193 cls 1.114 lat -14.009 lr 3.76e-05 tok/s 26311 min 0.6
+ep 0.40 step 400 mt 6.858 cls 1.133 lat -13.116 lr 5.01e-05 tok/s 26094 min 0.8
+ep 0.49 step 500 mt 6.726 cls 1.072 lat -13.927 lr 6.26e-05 tok/s 26136 min 1.0
+ep 0.59 step 600 mt 6.550 cls 1.061 lat -13.532 lr 7.51e-05 tok/s 25410 min 1.3
+ep 0.69 step 700 mt 6.370 cls 1.011 lat -11.483 lr 8.76e-05 tok/s 25546 min 1.5
+ep 0.79 step 800 mt 6.270 cls 1.019 lat -13.516 lr 1.00e-04 tok/s 25465 min 1.7
+ep 0.89 step 900 mt 6.174 cls 1.112 lat -14.028 lr 1.13e-04 tok/s 24950 min 1.9
+ep 0.99 step 1000 mt 5.965 cls 0.975 lat -12.289 lr 1.25e-04 tok/s 25295 min 2.1
+== epoch 1 step 1009 valid_nll 5.347 ppl 210.0
+ep 1.09 step 1100 mt 5.265 cls 0.800 lat -10.024 lr 1.38e-04 tok/s 24667 min 2.4
+ep 1.19 step 1200 mt 5.834 cls 0.868 lat -13.389 lr 1.50e-04 tok/s 25434 min 2.6
+ep 1.29 step 1300 mt 5.746 cls 0.780 lat -12.971 lr 1.63e-04 tok/s 25730 min 2.8
+ep 1.39 step 1400 mt 5.662 cls 0.643 lat -13.683 lr 1.75e-04 tok/s 25616 min 3.0
+ep 1.49 step 1500 mt 5.577 cls 0.517 lat -13.502 lr 1.88e-04 tok/s 25328 min 3.2
+ep 1.58 step 1600 mt 5.609 cls 0.557 lat -15.217 lr 2.00e-04 tok/s 25584 min 3.4
+ep 1.68 step 1700 mt 5.438 cls 0.493 lat -13.159 lr 2.13e-04 tok/s 25193 min 3.6
+ep 1.78 step 1800 mt 5.383 cls 0.426 lat -13.525 lr 2.25e-04 tok/s 25613 min 3.8
+ep 1.88 step 1900 mt 5.262 cls 0.370 lat -12.163 lr 2.38e-04 tok/s 25615 min 4.0
+ep 1.98 step 2000 mt 5.269 cls 0.420 lat -13.219 lr 2.50e-04 tok/s 25899 min 4.3
+== epoch 2 step 2018 valid_nll 4.447 ppl 85.3
+ep 2.08 step 2100 mt 4.251 cls 0.347 lat -10.834 lr 2.63e-04 tok/s 25906 min 4.5
+ep 2.18 step 2200 mt 5.066 cls 0.347 lat -12.980 lr 2.75e-04 tok/s 25676 min 4.7
+ep 2.28 step 2300 mt 5.043 cls 0.420 lat -13.372 lr 2.88e-04 tok/s 25773 min 4.9
+ep 2.38 step 2400 mt 4.991 cls 0.388 lat -12.922 lr 3.00e-04 tok/s 23837 min 5.1
+ep 2.48 step 2500 mt 4.865 cls 0.367 lat -12.595 lr 3.13e-04 tok/s 25476 min 5.3
+ep 2.58 step 2600 mt 4.910 cls 0.439 lat -14.572 lr 3.25e-04 tok/s 25565 min 5.6
+ep 2.67 step 2700 mt 4.838 cls 0.362 lat -13.400 lr 3.38e-04 tok/s 25726 min 5.8
+ep 2.77 step 2800 mt 4.727 cls 0.352 lat -12.298 lr 3.50e-04 tok/s 25750 min 6.0
+ep 2.87 step 2900 mt 4.687 cls 0.350 lat -13.301 lr 3.63e-04 tok/s 25682 min 6.2
+ep 2.97 step 3000 mt 4.649 cls 0.324 lat -12.974 lr 3.75e-04 tok/s 25646 min 6.4
+== epoch 3 step 3027 valid_nll 3.549 ppl 34.8
+ep 3.07 step 3100 mt 3.326 cls 0.245 lat -10.047 lr 3.88e-04 tok/s 25726 min 6.6
+ep 3.17 step 3200 mt 4.542 cls 0.309 lat -13.427 lr 4.00e-04 tok/s 25906 min 6.8
+ep 3.27 step 3300 mt 4.492 cls 0.278 lat -13.817 lr 4.13e-04 tok/s 25477 min 7.0
+ep 3.37 step 3400 mt 4.491 cls 0.278 lat -14.149 lr 4.25e-04 tok/s 26218 min 7.2
+ep 3.47 step 3500 mt 4.380 cls 0.246 lat -12.999 lr 4.38e-04 tok/s 25543 min 7.5
+ep 3.57 step 3600 mt 4.387 cls 0.226 lat -13.737 lr 4.50e-04 tok/s 25684 min 7.7
+ep 3.67 step 3700 mt 4.264 cls 0.311 lat -12.226 lr 4.63e-04 tok/s 25486 min 7.9
+ep 3.77 step 3800 mt 4.292 cls 0.254 lat -13.578 lr 4.75e-04 tok/s 25669 min 8.1
+ep 3.86 step 3900 mt 4.127 cls 0.214 lat -10.672 lr 4.88e-04 tok/s 25475 min 8.3
+ep 3.96 step 4000 mt 4.261 cls 0.241 lat -13.795 lr 5.00e-04 tok/s 25946 min 8.5
+== epoch 4 step 4036 valid_nll 3.001 ppl 20.1
+ep 4.06 step 4100 mt 2.638 cls 0.131 lat -8.167 lr 4.94e-04 tok/s 25690 min 8.7
+ep 4.16 step 4200 mt 4.099 cls 0.236 lat -13.077 lr 4.88e-04 tok/s 25597 min 8.9
+ep 4.26 step 4300 mt 4.091 cls 0.201 lat -13.708 lr 4.82e-04 tok/s 25653 min 9.2
+ep 4.36 step 4400 mt 4.075 cls 0.235 lat -13.910 lr 4.77e-04 tok/s 25366 min 9.4
+ep 4.46 step 4500 mt 4.099 cls 0.206 lat -14.146 lr 4.71e-04 tok/s 25961 min 9.6
+ep 4.56 step 4600 mt 3.990 cls 0.177 lat -12.904 lr 4.66e-04 tok/s 25704 min 9.8
+ep 4.66 step 4700 mt 3.924 cls 0.236 lat -12.122 lr 4.61e-04 tok/s 25458 min 10.0
+ep 4.76 step 4800 mt 3.910 cls 0.198 lat -11.974 lr 4.56e-04 tok/s 24777 min 10.2
+ep 4.86 step 4900 mt 3.938 cls 0.189 lat -12.896 lr 4.52e-04 tok/s 25976 min 10.4
+ep 4.95 step 5000 mt 3.952 cls 0.209 lat -13.818 lr 4.47e-04 tok/s 25994 min 10.6
+== epoch 5 step 5045 valid_nll 2.664 ppl 14.3
+ep 5.05 step 5100 mt 2.101 cls 0.085 lat -7.055 lr 4.43e-04 tok/s 25625 min 10.9
+ep 5.15 step 5200 mt 3.810 cls 0.135 lat -12.647 lr 4.38e-04 tok/s 25661 min 11.1
+ep 5.25 step 5300 mt 3.852 cls 0.183 lat -13.650 lr 4.34e-04 tok/s 25848 min 11.3
+ep 5.35 step 5400 mt 3.741 cls 0.173 lat -11.951 lr 4.30e-04 tok/s 25625 min 11.5
+ep 5.45 step 5500 mt 3.803 cls 0.157 lat -12.982 lr 4.26e-04 tok/s 25729 min 11.7
+ep 5.55 step 5600 mt 3.744 cls 0.180 lat -12.500 lr 4.23e-04 tok/s 25380 min 11.9
+ep 5.65 step 5700 mt 3.724 cls 0.144 lat -11.978 lr 4.19e-04 tok/s 25433 min 12.1
+ep 5.75 step 5800 mt 3.855 cls 0.197 lat -15.059 lr 4.15e-04 tok/s 25831 min 12.3
+ep 5.85 step 5900 mt 3.765 cls 0.169 lat -13.383 lr 4.12e-04 tok/s 25888 min 12.5
+ep 5.95 step 6000 mt 3.760 cls 0.137 lat -13.726 lr 4.08e-04 tok/s 25860 min 12.8
+== epoch 6 step 6054 valid_nll 2.467 ppl 11.8
+ep 6.04 step 6100 mt 1.679 cls 0.072 lat -5.753 lr 4.05e-04 tok/s 25740 min 13.0
+ep 6.14 step 6200 mt 3.623 cls 0.108 lat -11.933 lr 4.02e-04 tok/s 25778 min 13.2
+ep 6.24 step 6300 mt 3.648 cls 0.142 lat -13.023 lr 3.98e-04 tok/s 25679 min 13.4
+ep 6.34 step 6400 mt 3.636 cls 0.162 lat -12.723 lr 3.95e-04 tok/s 25789 min 13.6
+ep 6.44 step 6500 mt 3.637 cls 0.125 lat -13.442 lr 3.92e-04 tok/s 25472 min 13.8
+ep 6.54 step 6600 mt 3.708 cls 0.124 lat -15.002 lr 3.89e-04 tok/s 25799 min 14.0
+ep 6.64 step 6700 mt 3.642 cls 0.133 lat -13.535 lr 3.86e-04 tok/s 25810 min 14.2
+ep 6.74 step 6800 mt 3.625 cls 0.119 lat -12.759 lr 3.83e-04 tok/s 25880 min 14.5
+ep 6.84 step 6900 mt 3.611 cls 0.180 lat -12.907 lr 3.81e-04 tok/s 25630 min 14.7
+ep 6.94 step 7000 mt 3.650 cls 0.166 lat -13.909 lr 3.78e-04 tok/s 25880 min 14.9
+== epoch 7 step 7063 valid_nll 2.360 ppl 10.6
+ep 7.04 step 7100 mt 1.280 cls 0.038 lat -4.321 lr 3.75e-04 tok/s 20866 min 15.1
+ep 7.13 step 7200 mt 3.557 cls 0.156 lat -13.254 lr 3.73e-04 tok/s 25924 min 15.3
+ep 7.23 step 7300 mt 3.536 cls 0.099 lat -13.127 lr 3.70e-04 tok/s 25236 min 15.5
+ep 7.33 step 7400 mt 3.565 cls 0.102 lat -13.511 lr 3.68e-04 tok/s 25946 min 15.7
+ep 7.43 step 7500 mt 3.523 cls 0.105 lat -13.081 lr 3.65e-04 tok/s 25390 min 16.0
+ep 7.53 step 7600 mt 3.516 cls 0.121 lat -12.836 lr 3.63e-04 tok/s 25637 min 16.2
+ep 7.63 step 7700 mt 3.557 cls 0.141 lat -13.949 lr 3.60e-04 tok/s 25762 min 16.4
+ep 7.73 step 7800 mt 3.549 cls 0.138 lat -13.037 lr 3.58e-04 tok/s 26149 min 16.6
+ep 7.83 step 7900 mt 3.508 cls 0.147 lat -12.703 lr 3.56e-04 tok/s 25669 min 16.8
+ep 7.93 step 8000 mt 3.507 cls 0.117 lat -12.472 lr 3.54e-04 tok/s 25646 min 17.0
+== epoch 8 step 8072 valid_nll 2.286 ppl 9.8
+ep 8.03 step 8100 mt 0.972 cls 0.025 lat -3.685 lr 3.51e-04 tok/s 25905 min 17.2
+ep 8.13 step 8200 mt 3.478 cls 0.113 lat -13.566 lr 3.49e-04 tok/s 25946 min 17.4
+ep 8.22 step 8300 mt 3.483 cls 0.112 lat -12.965 lr 3.47e-04 tok/s 25730 min 17.6
+ep 8.32 step 8400 mt 3.466 cls 0.114 lat -13.477 lr 3.45e-04 tok/s 25459 min 17.9
+ep 8.42 step 8500 mt 3.431 cls 0.126 lat -12.491 lr 3.43e-04 tok/s 25720 min 18.1
+ep 8.52 step 8600 mt 3.453 cls 0.095 lat -13.293 lr 3.41e-04 tok/s 25720 min 18.3
+ep 8.62 step 8700 mt 3.426 cls 0.086 lat -11.904 lr 3.39e-04 tok/s 25603 min 18.5
+ep 8.72 step 8800 mt 3.447 cls 0.123 lat -12.779 lr 3.37e-04 tok/s 25855 min 18.7
+ep 8.82 step 8900 mt 3.449 cls 0.127 lat -13.602 lr 3.35e-04 tok/s 25639 min 18.9
+ep 8.92 step 9000 mt 3.479 cls 0.154 lat -13.257 lr 3.33e-04 tok/s 25986 min 19.1
+== epoch 9 step 9081 valid_nll 2.233 ppl 9.3
+ep 9.02 step 9100 mt 0.641 cls 0.013 lat -2.250 lr 3.31e-04 tok/s 25918 min 19.3
+ep 9.12 step 9200 mt 3.403 cls 0.143 lat -13.387 lr 3.30e-04 tok/s 25945 min 19.6
+ep 9.22 step 9300 mt 3.351 cls 0.093 lat -11.841 lr 3.28e-04 tok/s 25460 min 19.8
+ep 9.32 step 9400 mt 3.384 cls 0.097 lat -13.029 lr 3.26e-04 tok/s 25619 min 20.0
+ep 9.41 step 9500 mt 3.392 cls 0.070 lat -13.065 lr 3.24e-04 tok/s 25049 min 20.2
+ep 9.51 step 9600 mt 3.398 cls 0.063 lat -12.626 lr 3.23e-04 tok/s 25798 min 20.4
+ep 9.61 step 9700 mt 3.384 cls 0.116 lat -12.993 lr 3.21e-04 tok/s 25652 min 20.6
+ep 9.71 step 9800 mt 3.447 cls 0.117 lat -14.717 lr 3.19e-04 tok/s 25947 min 20.8
+ep 9.81 step 9900 mt 3.443 cls 0.124 lat -14.341 lr 3.18e-04 tok/s 25525 min 21.0
+ep 9.91 step 10000 mt 3.404 cls 0.086 lat -13.459 lr 3.16e-04 tok/s 25344 min 21.3
+== epoch 10 step 10090 valid_nll 2.174 ppl 8.8
+ep 10.01 step 10100 mt 0.334 cls 0.004 lat -1.205 lr 3.15e-04 tok/s 26105 min 21.5
+ep 10.11 step 10200 mt 3.360 cls 0.084 lat -13.939 lr 3.13e-04 tok/s 25609 min 21.7
+ep 10.21 step 10300 mt 3.373 cls 0.100 lat -14.362 lr 3.12e-04 tok/s 25522 min 21.9
+ep 10.31 step 10400 mt 3.301 cls 0.084 lat -11.830 lr 3.10e-04 tok/s 25668 min 22.1
+ep 10.41 step 10500 mt 3.346 cls 0.099 lat -13.412 lr 3.09e-04 tok/s 25863 min 22.3
+ep 10.50 step 10600 mt 3.371 cls 0.098 lat -13.357 lr 3.07e-04 tok/s 25787 min 22.5
+ep 10.60 step 10700 mt 3.330 cls 0.112 lat -12.174 lr 3.06e-04 tok/s 25833 min 22.7
+ep 10.70 step 10800 mt 3.331 cls 0.080 lat -12.184 lr 3.04e-04 tok/s 26407 min 22.9
+ep 10.80 step 10900 mt 3.357 cls 0.090 lat -13.921 lr 3.03e-04 tok/s 25662 min 23.2
+ep 10.90 step 11000 mt 3.377 cls 0.073 lat -13.390 lr 3.01e-04 tok/s 26336 min 23.4
+== epoch 11 step 11099 valid_nll 2.133 ppl 8.4
+ep 11.00 step 11100 mt 0.031 cls 0.001 lat -0.080 lr 3.00e-04 tok/s 24588 min 23.6
+ep 11.10 step 11200 mt 3.263 cls 0.113 lat -11.854 lr 2.99e-04 tok/s 26097 min 23.8
+ep 11.20 step 11300 mt 3.324 cls 0.066 lat -14.138 lr 2.97e-04 tok/s 25627 min 24.0
+ep 11.30 step 11400 mt 3.325 cls 0.101 lat -13.532 lr 2.96e-04 tok/s 26095 min 24.2
+ep 11.40 step 11500 mt 3.334 cls 0.085 lat -14.185 lr 2.95e-04 tok/s 26250 min 24.4
+ep 11.50 step 11600 mt 3.316 cls 0.076 lat -13.113 lr 2.94e-04 tok/s 26180 min 24.6
+ep 11.59 step 11700 mt 3.301 cls 0.127 lat -13.473 lr 2.92e-04 tok/s 25897 min 24.8
+ep 11.69 step 11800 mt 3.320 cls 0.115 lat -13.121 lr 2.91e-04 tok/s 26181 min 25.0
+ep 11.79 step 11900 mt 3.312 cls 0.065 lat -13.370 lr 2.90e-04 tok/s 25482 min 25.2
+ep 11.89 step 12000 mt 3.310 cls 0.096 lat -13.062 lr 2.89e-04 tok/s 26000 min 25.5
+ep 11.99 step 12100 mt 3.227 cls 0.068 lat -11.249 lr 2.87e-04 tok/s 25563 min 25.7
+== epoch 12 step 12108 valid_nll 2.099 ppl 8.2
+ep 12.09 step 12200 mt 2.973 cls 0.066 lat -11.864 lr 2.86e-04 tok/s 25785 min 25.9
+ep 12.19 step 12300 mt 3.251 cls 0.091 lat -12.914 lr 2.85e-04 tok/s 25991 min 26.1
+ep 12.29 step 12400 mt 3.281 cls 0.074 lat -13.669 lr 2.84e-04 tok/s 25280 min 26.3
+ep 12.39 step 12500 mt 3.263 cls 0.074 lat -12.783 lr 2.83e-04 tok/s 25513 min 26.5
+ep 12.49 step 12600 mt 3.288 cls 0.058 lat -13.504 lr 2.82e-04 tok/s 26020 min 26.7
+ep 12.59 step 12700 mt 3.248 cls 0.070 lat -13.419 lr 2.81e-04 tok/s 25395 min 26.9
+ep 12.68 step 12800 mt 3.241 cls 0.087 lat -12.392 lr 2.79e-04 tok/s 25687 min 27.2
+ep 12.78 step 12900 mt 3.318 cls 0.097 lat -13.933 lr 2.78e-04 tok/s 25841 min 27.4
+ep 12.88 step 13000 mt 3.268 cls 0.074 lat -12.871 lr 2.77e-04 tok/s 25790 min 27.6
+ep 12.98 step 13100 mt 3.285 cls 0.094 lat -13.750 lr 2.76e-04 tok/s 25540 min 27.8
+== epoch 13 step 13117 valid_nll 2.067 ppl 7.9
+ep 13.08 step 13200 mt 2.649 cls 0.031 lat -9.860 lr 2.75e-04 tok/s 25863 min 28.0
+ep 13.18 step 13300 mt 3.244 cls 0.095 lat -13.413 lr 2.74e-04 tok/s 25573 min 28.2
+ep 13.28 step 13400 mt 3.219 cls 0.057 lat -12.571 lr 2.73e-04 tok/s 25557 min 28.4
+ep 13.38 step 13500 mt 3.240 cls 0.072 lat -13.679 lr 2.72e-04 tok/s 25515 min 28.6
+ep 13.48 step 13600 mt 3.250 cls 0.080 lat -14.019 lr 2.71e-04 tok/s 25394 min 28.9
+ep 13.58 step 13700 mt 3.218 cls 0.066 lat -12.267 lr 2.70e-04 tok/s 25605 min 29.1
+ep 13.68 step 13800 mt 3.210 cls 0.085 lat -12.379 lr 2.69e-04 tok/s 24901 min 29.3
+ep 13.78 step 13900 mt 3.243 cls 0.098 lat -13.755 lr 2.68e-04 tok/s 25462 min 29.5
+ep 13.87 step 14000 mt 3.258 cls 0.089 lat -13.566 lr 2.67e-04 tok/s 25700 min 29.7
+ep 13.97 step 14100 mt 3.234 cls 0.075 lat -13.639 lr 2.66e-04 tok/s 25601 min 29.9
+== epoch 14 step 14126 valid_nll 2.043 ppl 7.7
+ep 14.07 step 14200 mt 2.375 cls 0.042 lat -9.470 lr 2.65e-04 tok/s 23847 min 30.2
+ep 14.17 step 14300 mt 3.191 cls 0.058 lat -13.003 lr 2.64e-04 tok/s 25357 min 30.4
+ep 14.27 step 14400 mt 3.220 cls 0.082 lat -13.454 lr 2.64e-04 tok/s 25368 min 30.6
+ep 14.37 step 14500 mt 3.161 cls 0.098 lat -12.582 lr 2.63e-04 tok/s 25010 min 30.8
+ep 14.47 step 14600 mt 3.214 cls 0.055 lat -13.322 lr 2.62e-04 tok/s 25435 min 31.0
+ep 14.57 step 14700 mt 3.212 cls 0.068 lat -14.057 lr 2.61e-04 tok/s 25457 min 31.2
+ep 14.67 step 14800 mt 3.253 cls 0.109 lat -14.076 lr 2.60e-04 tok/s 25987 min 31.4
+ep 14.77 step 14900 mt 3.193 cls 0.055 lat -12.737 lr 2.59e-04 tok/s 25589 min 31.7
+ep 14.87 step 15000 mt 3.217 cls 0.068 lat -12.973 lr 2.58e-04 tok/s 25861 min 31.9
+ep 14.96 step 15100 mt 3.164 cls 0.091 lat -12.038 lr 2.57e-04 tok/s 25319 min 32.1
+== epoch 15 step 15135 valid_nll 2.021 ppl 7.5
+ep 15.06 step 15200 mt 2.059 cls 0.044 lat -8.353 lr 2.56e-04 tok/s 25467 min 32.3
+ep 15.16 step 15300 mt 3.174 cls 0.065 lat -13.231 lr 2.56e-04 tok/s 25885 min 32.5
+ep 15.26 step 15400 mt 3.170 cls 0.043 lat -13.665 lr 2.55e-04 tok/s 25884 min 32.7
+ep 15.36 step 15500 mt 3.129 cls 0.039 lat -11.995 lr 2.54e-04 tok/s 25242 min 32.9
+ep 15.46 step 15600 mt 3.188 cls 0.068 lat -13.804 lr 2.53e-04 tok/s 25797 min 33.1
+ep 15.56 step 15700 mt 3.182 cls 0.048 lat -12.914 lr 2.52e-04 tok/s 25636 min 33.4
+ep 15.66 step 15800 mt 3.159 cls 0.080 lat -12.685 lr 2.52e-04 tok/s 25635 min 33.6
+ep 15.76 step 15900 mt 3.208 cls 0.129 lat -13.392 lr 2.51e-04 tok/s 26053 min 33.8
+ep 15.86 step 16000 mt 3.209 cls 0.072 lat -13.714 lr 2.50e-04 tok/s 26029 min 34.0
+ep 15.96 step 16100 mt 3.181 cls 0.057 lat -12.460 lr 2.49e-04 tok/s 25868 min 34.2
+== epoch 16 step 16144 valid_nll 1.989 ppl 7.3
+ep 16.05 step 16200 mt 1.782 cls 0.015 lat -7.943 lr 2.48e-04 tok/s 24881 min 34.4
+ep 16.15 step 16300 mt 3.134 cls 0.053 lat -13.054 lr 2.48e-04 tok/s 25552 min 34.7
+ep 16.25 step 16400 mt 3.147 cls 0.063 lat -12.886 lr 2.47e-04 tok/s 25587 min 34.9
+ep 16.35 step 16500 mt 3.180 cls 0.073 lat -14.100 lr 2.46e-04 tok/s 19370 min 35.1
+ep 16.45 step 16600 mt 3.130 cls 0.067 lat -11.431 lr 2.45e-04 tok/s 25864 min 35.4
+ep 16.55 step 16700 mt 3.190 cls 0.055 lat -13.605 lr 2.45e-04 tok/s 25541 min 35.6
+ep 16.65 step 16800 mt 3.117 cls 0.075 lat -12.360 lr 2.44e-04 tok/s 25579 min 35.8
+ep 16.75 step 16900 mt 3.167 cls 0.062 lat -13.778 lr 2.43e-04 tok/s 25854 min 36.0
+ep 16.85 step 17000 mt 3.134 cls 0.077 lat -11.632 lr 2.43e-04 tok/s 25579 min 36.2
+ep 16.95 step 17100 mt 3.166 cls 0.047 lat -13.674 lr 2.42e-04 tok/s 25982 min 36.4
+== epoch 17 step 17153 valid_nll 1.970 ppl 7.2
+ep 17.05 step 17200 mt 1.441 cls 0.024 lat -5.953 lr 2.41e-04 tok/s 25554 min 36.6
+ep 17.14 step 17300 mt 3.137 cls 0.048 lat -13.856 lr 2.40e-04 tok/s 26140 min 36.8
+ep 17.24 step 17400 mt 3.177 cls 0.080 lat -14.537 lr 2.40e-04 tok/s 25671 min 37.0
+ep 17.34 step 17500 mt 3.113 cls 0.038 lat -12.907 lr 2.39e-04 tok/s 25833 min 37.3
+ep 17.44 step 17600 mt 3.150 cls 0.075 lat -13.077 lr 2.38e-04 tok/s 25662 min 37.5
+ep 17.54 step 17700 mt 3.161 cls 0.073 lat -13.614 lr 2.38e-04 tok/s 25646 min 37.7
+ep 17.64 step 17800 mt 3.133 cls 0.060 lat -12.832 lr 2.37e-04 tok/s 25552 min 37.9
+ep 17.74 step 17900 mt 3.144 cls 0.065 lat -12.677 lr 2.36e-04 tok/s 25637 min 38.1
+ep 17.84 step 18000 mt 3.084 cls 0.075 lat -11.308 lr 2.36e-04 tok/s 25217 min 38.3
+ep 17.94 step 18100 mt 3.150 cls 0.087 lat -13.261 lr 2.35e-04 tok/s 25068 min 38.5
+== epoch 18 step 18162 valid_nll 1.972 ppl 7.2
+ep 18.04 step 18200 mt 1.165 cls 0.008 lat -4.409 lr 2.34e-04 tok/s 25625 min 38.8
+ep 18.14 step 18300 mt 3.100 cls 0.037 lat -12.670 lr 2.34e-04 tok/s 25478 min 39.0
+ep 18.23 step 18400 mt 3.098 cls 0.047 lat -12.973 lr 2.33e-04 tok/s 25499 min 39.2
+ep 18.33 step 18500 mt 3.105 cls 0.045 lat -12.958 lr 2.32e-04 tok/s 25140 min 39.4
+ep 18.43 step 18600 mt 3.114 cls 0.038 lat -12.671 lr 2.32e-04 tok/s 25186 min 39.6
+ep 18.53 step 18700 mt 3.143 cls 0.086 lat -13.644 lr 2.31e-04 tok/s 25445 min 39.8
+ep 18.63 step 18800 mt 3.184 cls 0.065 lat -15.561 lr 2.31e-04 tok/s 25398 min 40.0
+ep 18.73 step 18900 mt 3.123 cls 0.035 lat -13.526 lr 2.30e-04 tok/s 24474 min 40.3
+ep 18.83 step 19000 mt 3.129 cls 0.075 lat -12.838 lr 2.29e-04 tok/s 25666 min 40.5
+ep 18.93 step 19100 mt 3.114 cls 0.030 lat -12.901 lr 2.29e-04 tok/s 25436 min 40.7
+== epoch 19 step 19171 valid_nll 1.943 ppl 7.0
+ep 19.03 step 19200 mt 0.898 cls 0.016 lat -3.787 lr 2.28e-04 tok/s 26182 min 40.9
+ep 19.13 step 19300 mt 3.110 cls 0.060 lat -14.207 lr 2.28e-04 tok/s 25665 min 41.1
+ep 19.23 step 19400 mt 3.108 cls 0.076 lat -13.431 lr 2.27e-04 tok/s 25494 min 41.3
+ep 19.33 step 19500 mt 3.101 cls 0.039 lat -13.779 lr 2.26e-04 tok/s 25315 min 41.6
+ep 19.42 step 19600 mt 3.074 cls 0.079 lat -12.348 lr 2.26e-04 tok/s 24966 min 41.8
+ep 19.52 step 19700 mt 3.108 cls 0.044 lat -13.013 lr 2.25e-04 tok/s 25536 min 42.0
+ep 19.62 step 19800 mt 3.107 cls 0.055 lat -12.939 lr 2.25e-04 tok/s 25310 min 42.2
+ep 19.72 step 19900 mt 3.077 cls 0.044 lat -12.325 lr 2.24e-04 tok/s 25407 min 42.4
+ep 19.82 step 20000 mt 3.121 cls 0.042 lat -13.496 lr 2.24e-04 tok/s 25791 min 42.6
+ep 19.92 step 20100 mt 3.093 cls 0.048 lat -12.189 lr 2.23e-04 tok/s 25269 min 42.8
+== epoch 20 step 20180 valid_nll 1.936 ppl 6.9
+ep 20.02 step 20200 mt 0.605 cls 0.008 lat -2.452 lr 2.22e-04 tok/s 25218 min 43.1
+ep 20.12 step 20300 mt 3.049 cls 0.056 lat -12.631 lr 2.22e-04 tok/s 24807 min 43.3
+ep 20.22 step 20400 mt 3.106 cls 0.069 lat -14.157 lr 2.21e-04 tok/s 25476 min 43.5
+ep 20.32 step 20500 mt 3.066 cls 0.049 lat -12.946 lr 2.21e-04 tok/s 25302 min 43.7
+ep 20.42 step 20600 mt 3.076 cls 0.048 lat -12.267 lr 2.20e-04 tok/s 25161 min 43.9
+ep 20.51 step 20700 mt 3.107 cls 0.042 lat -14.086 lr 2.20e-04 tok/s 25341 min 44.1
+ep 20.61 step 20800 mt 3.112 cls 0.065 lat -14.255 lr 2.19e-04 tok/s 25390 min 44.4
+ep 20.71 step 20900 mt 3.068 cls 0.038 lat -12.192 lr 2.19e-04 tok/s 25387 min 44.6
+ep 20.81 step 21000 mt 3.076 cls 0.052 lat -12.607 lr 2.18e-04 tok/s 24982 min 44.8
+ep 20.91 step 21100 mt 3.110 cls 0.079 lat -13.957 lr 2.18e-04 tok/s 25184 min 45.0
+== epoch 21 step 21189 valid_nll 1.921 ppl 6.8
+ep 21.01 step 21200 mt 0.334 cls 0.004 lat -1.436 lr 2.17e-04 tok/s 24392 min 45.2
+ep 21.11 step 21300 mt 3.039 cls 0.055 lat -12.765 lr 2.17e-04 tok/s 25062 min 45.4
+ep 21.21 step 21400 mt 3.089 cls 0.060 lat -13.212 lr 2.16e-04 tok/s 25297 min 45.7
+ep 21.31 step 21500 mt 3.070 cls 0.056 lat -13.248 lr 2.16e-04 tok/s 24772 min 45.9
+ep 21.41 step 21600 mt 3.069 cls 0.046 lat -13.279 lr 2.15e-04 tok/s 25297 min 46.1
+ep 21.51 step 21700 mt 3.046 cls 0.057 lat -12.453 lr 2.15e-04 tok/s 24944 min 46.3
+ep 21.60 step 21800 mt 3.070 cls 0.074 lat -13.059 lr 2.14e-04 tok/s 25226 min 46.5
+ep 21.70 step 21900 mt 3.053 cls 0.043 lat -12.444 lr 2.14e-04 tok/s 25173 min 46.7
+ep 21.80 step 22000 mt 3.068 cls 0.065 lat -12.552 lr 2.13e-04 tok/s 25382 min 47.0
+ep 21.90 step 22100 mt 3.141 cls 0.048 lat -16.112 lr 2.13e-04 tok/s 25867 min 47.2
+== epoch 22 step 22198 valid_nll 1.910 ppl 6.8
+ep 22.00 step 22200 mt 0.064 cls 0.000 lat -0.310 lr 2.12e-04 tok/s 25794 min 47.4
+ep 22.10 step 22300 mt 2.999 cls 0.047 lat -12.109 lr 2.12e-04 tok/s 25248 min 47.6
+ep 22.20 step 22400 mt 3.049 cls 0.046 lat -13.387 lr 2.11e-04 tok/s 25306 min 47.8
+ep 22.30 step 22500 mt 3.057 cls 0.090 lat -13.288 lr 2.11e-04 tok/s 25387 min 48.0
+ep 22.40 step 22600 mt 3.111 cls 0.060 lat -15.110 lr 2.10e-04 tok/s 25369 min 48.2
+ep 22.50 step 22700 mt 3.083 cls 0.042 lat -14.091 lr 2.10e-04 tok/s 25387 min 48.5
+ep 22.60 step 22800 mt 3.012 cls 0.040 lat -12.001 lr 2.09e-04 tok/s 24794 min 48.7
+ep 22.69 step 22900 mt 3.051 cls 0.073 lat -12.515 lr 2.09e-04 tok/s 25333 min 48.9
+ep 22.79 step 23000 mt 3.101 cls 0.073 lat -13.964 lr 2.09e-04 tok/s 25571 min 49.1
+ep 22.89 step 23100 mt 3.089 cls 0.081 lat -13.903 lr 2.08e-04 tok/s 25359 min 49.3
+ep 22.99 step 23200 mt 3.027 cls 0.039 lat -11.507 lr 2.08e-04 tok/s 25272 min 49.5
+== epoch 23 step 23207 valid_nll 1.903 ppl 6.7
+ep 23.09 step 23300 mt 2.811 cls 0.035 lat -12.014 lr 2.07e-04 tok/s 24971 min 49.8
+ep 23.19 step 23400 mt 3.064 cls 0.040 lat -14.082 lr 2.07e-04 tok/s 25403 min 50.0
+ep 23.29 step 23500 mt 3.033 cls 0.023 lat -12.384 lr 2.06e-04 tok/s 24933 min 50.2
+ep 23.39 step 23600 mt 3.012 cls 0.055 lat -12.208 lr 2.06e-04 tok/s 25101 min 50.4
+ep 23.49 step 23700 mt 3.061 cls 0.050 lat -13.399 lr 2.05e-04 tok/s 25315 min 50.6
+ep 23.59 step 23800 mt 3.055 cls 0.042 lat -13.308 lr 2.05e-04 tok/s 25142 min 50.8
+ep 23.69 step 23900 mt 3.065 cls 0.041 lat -13.472 lr 2.05e-04 tok/s 25557 min 51.0
+ep 23.78 step 24000 mt 3.066 cls 0.042 lat -14.112 lr 2.04e-04 tok/s 25375 min 51.3
+ep 23.88 step 24100 mt 3.054 cls 0.030 lat -14.114 lr 2.04e-04 tok/s 25307 min 51.5
+ep 23.98 step 24200 mt 3.012 cls 0.053 lat -11.800 lr 2.03e-04 tok/s 24794 min 51.7
+== epoch 24 step 24216 valid_nll 1.889 ppl 6.6
+ep 24.08 step 24300 mt 2.540 cls 0.028 lat -11.082 lr 2.03e-04 tok/s 25535 min 51.9
+ep 24.18 step 24400 mt 3.032 cls 0.059 lat -14.047 lr 2.02e-04 tok/s 25011 min 52.1
+ep 24.28 step 24500 mt 3.005 cls 0.036 lat -12.791 lr 2.02e-04 tok/s 25055 min 52.4
+ep 24.38 step 24600 mt 3.038 cls 0.041 lat -13.330 lr 2.02e-04 tok/s 25058 min 52.6
+ep 24.48 step 24700 mt 3.018 cls 0.062 lat -12.749 lr 2.01e-04 tok/s 25075 min 52.8
+ep 24.58 step 24800 mt 3.078 cls 0.071 lat -14.451 lr 2.01e-04 tok/s 25715 min 53.0
+ep 24.68 step 24900 mt 3.032 cls 0.066 lat -12.645 lr 2.00e-04 tok/s 25233 min 53.2
+ep 24.78 step 25000 mt 3.014 cls 0.067 lat -12.858 lr 2.00e-04 tok/s 25065 min 53.4
+ep 24.88 step 25100 mt 3.044 cls 0.031 lat -12.689 lr 2.00e-04 tok/s 25485 min 53.6
+ep 24.97 step 25200 mt 3.063 cls 0.110 lat -13.713 lr 1.99e-04 tok/s 25505 min 53.9
+== epoch 25 step 25225 valid_nll 1.880 ppl 6.6
+ep 25.07 step 25300 mt 2.251 cls 0.054 lat -9.856 lr 1.99e-04 tok/s 25285 min 54.1
+ep 25.17 step 25400 mt 3.013 cls 0.038 lat -13.317 lr 1.98e-04 tok/s 25376 min 54.3
+ep 25.27 step 25500 mt 3.057 cls 0.054 lat -15.329 lr 1.98e-04 tok/s 25677 min 54.5
+ep 25.37 step 25600 mt 3.013 cls 0.054 lat -12.841 lr 1.98e-04 tok/s 25114 min 54.7
+ep 25.47 step 25700 mt 3.008 cls 0.038 lat -12.649 lr 1.97e-04 tok/s 25322 min 54.9
+ep 25.57 step 25800 mt 3.022 cls 0.071 lat -13.060 lr 1.97e-04 tok/s 25209 min 55.1
+ep 25.67 step 25900 mt 3.059 cls 0.053 lat -13.917 lr 1.96e-04 tok/s 24508 min 55.4
+ep 25.77 step 26000 mt 3.022 cls 0.041 lat -12.600 lr 1.96e-04 tok/s 25023 min 55.6
+ep 25.87 step 26100 mt 3.041 cls 0.057 lat -12.973 lr 1.96e-04 tok/s 25428 min 55.8
+ep 25.97 step 26200 mt 2.993 cls 0.043 lat -11.755 lr 1.95e-04 tok/s 25138 min 56.0
+== epoch 26 step 26234 valid_nll 1.869 ppl 6.5
+ep 26.06 step 26300 mt 1.954 cls 0.031 lat -7.830 lr 1.95e-04 tok/s 25312 min 56.2
+ep 26.16 step 26400 mt 3.006 cls 0.045 lat -13.600 lr 1.95e-04 tok/s 25465 min 56.5
+ep 26.26 step 26500 mt 3.015 cls 0.022 lat -13.265 lr 1.94e-04 tok/s 25573 min 56.7
+ep 26.36 step 26600 mt 3.018 cls 0.019 lat -13.088 lr 1.94e-04 tok/s 25365 min 56.9
+ep 26.46 step 26700 mt 3.035 cls 0.028 lat -14.223 lr 1.94e-04 tok/s 25043 min 57.1
+ep 26.56 step 26800 mt 2.977 cls 0.043 lat -11.949 lr 1.93e-04 tok/s 25102 min 57.3
+ep 26.66 step 26900 mt 2.993 cls 0.023 lat -12.715 lr 1.93e-04 tok/s 25250 min 57.5
+ep 26.76 step 27000 mt 3.011 cls 0.057 lat -12.869 lr 1.92e-04 tok/s 25483 min 57.7
+ep 26.86 step 27100 mt 3.032 cls 0.055 lat -12.814 lr 1.92e-04 tok/s 24689 min 58.0
+ep 26.96 step 27200 mt 3.046 cls 0.065 lat -13.842 lr 1.92e-04 tok/s 25379 min 58.2
+== epoch 27 step 27243 valid_nll 1.863 ppl 6.4
+ep 27.06 step 27300 mt 1.719 cls 0.025 lat -7.768 lr 1.91e-04 tok/s 25603 min 58.4
+ep 27.15 step 27400 mt 2.960 cls 0.059 lat -12.904 lr 1.91e-04 tok/s 25485 min 58.6
+ep 27.25 step 27500 mt 3.005 cls 0.061 lat -13.517 lr 1.91e-04 tok/s 25043 min 58.8
+ep 27.35 step 27600 mt 3.008 cls 0.087 lat -13.305 lr 1.90e-04 tok/s 25582 min 59.0
+ep 27.45 step 27700 mt 3.025 cls 0.069 lat -14.518 lr 1.90e-04 tok/s 25291 min 59.3
+ep 27.55 step 27800 mt 3.011 cls 0.076 lat -12.797 lr 1.90e-04 tok/s 25553 min 59.5
+ep 27.65 step 27900 mt 2.973 cls 0.058 lat -11.740 lr 1.89e-04 tok/s 25232 min 59.7
+ep 27.75 step 28000 mt 3.029 cls 0.044 lat -13.791 lr 1.89e-04 tok/s 25794 min 59.9
+ep 27.85 step 28100 mt 3.005 cls 0.042 lat -13.436 lr 1.89e-04 tok/s 25391 min 60.1
+ep 27.95 step 28200 mt 3.000 cls 0.054 lat -12.640 lr 1.88e-04 tok/s 24764 min 60.3
+== epoch 28 step 28252 valid_nll 1.859 ppl 6.4
+ep 28.05 step 28300 mt 1.423 cls 0.022 lat -6.167 lr 1.88e-04 tok/s 25561 min 60.5
+ep 28.15 step 28400 mt 2.964 cls 0.034 lat -12.429 lr 1.88e-04 tok/s 25605 min 60.8
+ep 28.24 step 28500 mt 3.015 cls 0.086 lat -14.066 lr 1.87e-04 tok/s 25778 min 61.0
+ep 28.34 step 28600 mt 3.002 cls 0.028 lat -13.143 lr 1.87e-04 tok/s 25474 min 61.2
+ep 28.44 step 28700 mt 3.026 cls 0.038 lat -14.789 lr 1.87e-04 tok/s 25501 min 61.4
+ep 28.54 step 28800 mt 2.985 cls 0.037 lat -12.398 lr 1.86e-04 tok/s 25679 min 61.6
+ep 28.64 step 28900 mt 2.992 cls 0.073 lat -12.906 lr 1.86e-04 tok/s 25663 min 61.8
+ep 28.74 step 29000 mt 2.992 cls 0.038 lat -13.099 lr 1.86e-04 tok/s 25374 min 62.0
+ep 28.84 step 29100 mt 3.011 cls 0.032 lat -12.940 lr 1.85e-04 tok/s 25540 min 62.2
+ep 28.94 step 29200 mt 2.974 cls 0.041 lat -12.801 lr 1.85e-04 tok/s 25417 min 62.5
+== epoch 29 step 29261 valid_nll 1.853 ppl 6.4
+ep 29.04 step 29300 mt 1.159 cls 0.006 lat -5.219 lr 1.85e-04 tok/s 25957 min 62.7
+ep 29.14 step 29400 mt 2.955 cls 0.051 lat -12.319 lr 1.84e-04 tok/s 25524 min 62.9
+ep 29.24 step 29500 mt 2.990 cls 0.056 lat -13.318 lr 1.84e-04 tok/s 25841 min 63.1
+ep 29.33 step 29600 mt 2.961 cls 0.057 lat -12.387 lr 1.84e-04 tok/s 25688 min 63.3
+ep 29.43 step 29700 mt 2.991 cls 0.037 lat -13.515 lr 1.83e-04 tok/s 25945 min 63.5
+ep 29.53 step 29800 mt 2.969 cls 0.045 lat -13.177 lr 1.83e-04 tok/s 25433 min 63.7
+ep 29.63 step 29900 mt 2.989 cls 0.049 lat -13.427 lr 1.83e-04 tok/s 25434 min 63.9
+ep 29.73 step 30000 mt 2.991 cls 0.060 lat -13.145 lr 1.83e-04 tok/s 25540 min 64.2
+ep 29.83 step 30100 mt 3.010 cls 0.066 lat -13.514 lr 1.82e-04 tok/s 25748 min 64.4
+ep 29.93 step 30200 mt 3.007 cls 0.027 lat -13.639 lr 1.82e-04 tok/s 25733 min 64.6
+== epoch 30 step 30270 valid_nll 1.849 ppl 6.4
+ep 30.03 step 30300 mt 0.884 cls 0.007 lat -3.927 lr 1.82e-04 tok/s 24547 min 64.8
+ep 30.13 step 30400 mt 2.974 cls 0.047 lat -12.576 lr 1.81e-04 tok/s 25571 min 65.0
+ep 30.23 step 30500 mt 2.915 cls 0.024 lat -10.976 lr 1.81e-04 tok/s 24575 min 65.2
+ep 30.33 step 30600 mt 2.968 cls 0.040 lat -13.747 lr 1.81e-04 tok/s 25349 min 65.5
+ep 30.43 step 30700 mt 2.948 cls 0.042 lat -12.132 lr 1.80e-04 tok/s 25441 min 65.7
+ep 30.52 step 30800 mt 3.006 cls 0.065 lat -13.837 lr 1.80e-04 tok/s 26020 min 65.9
+ep 30.62 step 30900 mt 3.004 cls 0.076 lat -14.775 lr 1.80e-04 tok/s 25654 min 66.1
+ep 30.72 step 31000 mt 2.967 cls 0.042 lat -12.871 lr 1.80e-04 tok/s 25604 min 66.3
+ep 30.82 step 31100 mt 3.000 cls 0.051 lat -14.473 lr 1.79e-04 tok/s 25786 min 66.5
+ep 30.92 step 31200 mt 2.966 cls 0.056 lat -12.834 lr 1.79e-04 tok/s 25459 min 66.7
+== epoch 31 step 31279 valid_nll 1.837 ppl 6.3
+ep 31.02 step 31300 mt 0.628 cls 0.004 lat -3.029 lr 1.79e-04 tok/s 24317 min 67.0
+ep 31.12 step 31400 mt 2.934 cls 0.026 lat -12.528 lr 1.78e-04 tok/s 25438 min 67.2
+ep 31.22 step 31500 mt 2.979 cls 0.062 lat -14.066 lr 1.78e-04 tok/s 25761 min 67.4
+ep 31.32 step 31600 mt 2.980 cls 0.039 lat -13.731 lr 1.78e-04 tok/s 25716 min 67.6
+ep 31.42 step 31700 mt 2.926 cls 0.036 lat -11.351 lr 1.78e-04 tok/s 25285 min 67.8
+ep 31.52 step 31800 mt 2.926 cls 0.030 lat -11.357 lr 1.77e-04 tok/s 25351 min 68.0
+ep 31.61 step 31900 mt 2.992 cls 0.035 lat -14.302 lr 1.77e-04 tok/s 25592 min 68.2
+ep 31.71 step 32000 mt 2.969 cls 0.089 lat -12.941 lr 1.77e-04 tok/s 25465 min 68.5
+ep 31.81 step 32100 mt 2.975 cls 0.043 lat -13.019 lr 1.76e-04 tok/s 25380 min 68.7
+ep 31.91 step 32200 mt 3.015 cls 0.080 lat -14.403 lr 1.76e-04 tok/s 25679 min 68.9
+== epoch 32 step 32288 valid_nll 1.828 ppl 6.2
+ep 32.01 step 32300 mt 0.350 cls 0.001 lat -1.529 lr 1.76e-04 tok/s 25933 min 69.1
+ep 32.11 step 32400 mt 2.950 cls 0.044 lat -12.649 lr 1.76e-04 tok/s 25757 min 69.3
+ep 32.21 step 32500 mt 2.935 cls 0.029 lat -11.800 lr 1.75e-04 tok/s 25473 min 69.5
+ep 32.31 step 32600 mt 2.935 cls 0.029 lat -13.237 lr 1.75e-04 tok/s 25705 min 69.7
+ep 32.41 step 32700 mt 2.936 cls 0.034 lat -12.374 lr 1.75e-04 tok/s 25740 min 70.0
+ep 32.51 step 32800 mt 2.967 cls 0.020 lat -13.922 lr 1.75e-04 tok/s 25763 min 70.2
+ep 32.61 step 32900 mt 2.986 cls 0.055 lat -14.380 lr 1.74e-04 tok/s 25185 min 70.4
+ep 32.70 step 33000 mt 2.942 cls 0.043 lat -12.907 lr 1.74e-04 tok/s 25437 min 70.6
+ep 32.80 step 33100 mt 2.992 cls 0.078 lat -13.759 lr 1.74e-04 tok/s 25846 min 70.8
+ep 32.90 step 33200 mt 2.985 cls 0.067 lat -13.711 lr 1.74e-04 tok/s 25573 min 71.0
+== epoch 33 step 33297 valid_nll 1.832 ppl 6.2
+ep 33.00 step 33300 mt 0.088 cls 0.000 lat -0.372 lr 1.73e-04 tok/s 26205 min 71.2
+ep 33.10 step 33400 mt 2.935 cls 0.021 lat -12.857 lr 1.73e-04 tok/s 25710 min 71.4
+ep 33.20 step 33500 mt 2.990 cls 0.037 lat -15.010 lr 1.73e-04 tok/s 26081 min 71.7
+ep 33.30 step 33600 mt 2.923 cls 0.034 lat -11.731 lr 1.73e-04 tok/s 25372 min 71.9
+ep 33.40 step 33700 mt 2.959 cls 0.041 lat -13.275 lr 1.72e-04 tok/s 25830 min 72.1
+ep 33.50 step 33800 mt 2.958 cls 0.044 lat -12.930 lr 1.72e-04 tok/s 25919 min 72.3
+ep 33.60 step 33900 mt 2.949 cls 0.078 lat -13.092 lr 1.72e-04 tok/s 25278 min 72.5
+ep 33.70 step 34000 mt 2.943 cls 0.038 lat -12.847 lr 1.71e-04 tok/s 25494 min 72.7
+ep 33.79 step 34100 mt 2.979 cls 0.097 lat -13.701 lr 1.71e-04 tok/s 25747 min 72.9
+ep 33.89 step 34200 mt 2.966 cls 0.039 lat -14.019 lr 1.71e-04 tok/s 25536 min 73.1
+ep 33.99 step 34300 mt 2.955 cls 0.036 lat -12.629 lr 1.71e-04 tok/s 25769 min 73.3
+== epoch 34 step 34306 valid_nll 1.830 ppl 6.2
+ep 34.09 step 34400 mt 2.709 cls 0.024 lat -11.299 lr 1.70e-04 tok/s 25156 min 73.6
+ep 34.19 step 34500 mt 2.926 cls 0.032 lat -12.449 lr 1.70e-04 tok/s 25753 min 73.8
+ep 34.29 step 34600 mt 2.958 cls 0.036 lat -13.844 lr 1.70e-04 tok/s 25854 min 74.0
+ep 34.39 step 34700 mt 2.935 cls 0.034 lat -12.499 lr 1.70e-04 tok/s 25829 min 74.2
+ep 34.49 step 34800 mt 2.942 cls 0.024 lat -13.276 lr 1.70e-04 tok/s 25414 min 74.4
+ep 34.59 step 34900 mt 2.975 cls 0.081 lat -13.407 lr 1.69e-04 tok/s 26030 min 74.6
+ep 34.69 step 35000 mt 2.990 cls 0.070 lat -14.984 lr 1.69e-04 tok/s 25788 min 74.8
+ep 34.79 step 35100 mt 2.934 cls 0.043 lat -12.686 lr 1.69e-04 tok/s 25378 min 75.1
+ep 34.89 step 35200 mt 2.953 cls 0.037 lat -13.071 lr 1.69e-04 tok/s 24786 min 75.3
+ep 34.98 step 35300 mt 2.951 cls 0.013 lat -12.400 lr 1.68e-04 tok/s 25757 min 75.5
+== epoch 35 step 35315 valid_nll 1.816 ppl 6.1
+ep 35.08 step 35400 mt 2.477 cls 0.067 lat -10.879 lr 1.68e-04 tok/s 25345 min 75.7
+ep 35.18 step 35500 mt 2.908 cls 0.022 lat -12.085 lr 1.68e-04 tok/s 25538 min 75.9
+ep 35.28 step 35600 mt 2.960 cls 0.096 lat -13.993 lr 1.68e-04 tok/s 25449 min 76.1
+ep 35.38 step 35700 mt 2.948 cls 0.040 lat -13.107 lr 1.67e-04 tok/s 25784 min 76.3
+ep 35.48 step 35800 mt 2.914 cls 0.031 lat -11.897 lr 1.67e-04 tok/s 25534 min 76.5
+ep 35.58 step 35900 mt 2.988 cls 0.016 lat -14.939 lr 1.67e-04 tok/s 25661 min 76.8
+ep 35.68 step 36000 mt 2.949 cls 0.055 lat -13.329 lr 1.67e-04 tok/s 25713 min 77.0
+ep 35.78 step 36100 mt 2.956 cls 0.027 lat -13.422 lr 1.66e-04 tok/s 25966 min 77.2
+ep 35.88 step 36200 mt 2.909 cls 0.011 lat -11.957 lr 1.66e-04 tok/s 25219 min 77.4
+ep 35.98 step 36300 mt 2.939 cls 0.023 lat -13.291 lr 1.66e-04 tok/s 25566 min 77.6
+== epoch 36 step 36324 valid_nll 1.815 ppl 6.1
+ep 36.07 step 36400 mt 2.214 cls 0.032 lat -9.728 lr 1.66e-04 tok/s 25525 min 77.8
+ep 36.17 step 36500 mt 2.937 cls 0.058 lat -13.804 lr 1.66e-04 tok/s 25677 min 78.0
+ep 36.27 step 36600 mt 2.934 cls 0.034 lat -13.283 lr 1.65e-04 tok/s 25607 min 78.3
+ep 36.37 step 36700 mt 2.936 cls 0.029 lat -13.879 lr 1.65e-04 tok/s 25563 min 78.5
+ep 36.47 step 36800 mt 2.951 cls 0.039 lat -13.655 lr 1.65e-04 tok/s 25551 min 78.7
+ep 36.57 step 36900 mt 2.926 cls 0.048 lat -12.363 lr 1.65e-04 tok/s 25660 min 78.9
+ep 36.67 step 37000 mt 2.932 cls 0.059 lat -12.696 lr 1.64e-04 tok/s 25609 min 79.1
+ep 36.77 step 37100 mt 2.883 cls 0.048 lat -11.741 lr 1.64e-04 tok/s 25353 min 79.3
+ep 36.87 step 37200 mt 2.928 cls 0.070 lat -12.662 lr 1.64e-04 tok/s 25556 min 79.5
+ep 36.97 step 37300 mt 2.970 cls 0.029 lat -13.921 lr 1.64e-04 tok/s 25872 min 79.7
+== epoch 37 step 37333 valid_nll 1.808 ppl 6.1
+ep 37.07 step 37400 mt 1.942 cls 0.019 lat -8.847 lr 1.64e-04 tok/s 25586 min 80.0
+ep 37.16 step 37500 mt 2.907 cls 0.044 lat -12.374 lr 1.63e-04 tok/s 25479 min 80.2
+ep 37.26 step 37600 mt 2.962 cls 0.072 lat -14.732 lr 1.63e-04 tok/s 25172 min 80.4
+ep 37.36 step 37700 mt 2.919 cls 0.045 lat -13.209 lr 1.63e-04 tok/s 25775 min 80.6
+ep 37.46 step 37800 mt 2.920 cls 0.040 lat -12.927 lr 1.63e-04 tok/s 25845 min 80.8
+ep 37.56 step 37900 mt 2.955 cls 0.037 lat -14.153 lr 1.62e-04 tok/s 25869 min 81.0
+ep 37.66 step 38000 mt 2.925 cls 0.068 lat -13.169 lr 1.62e-04 tok/s 25435 min 81.2
+ep 37.76 step 38100 mt 2.951 cls 0.020 lat -13.238 lr 1.62e-04 tok/s 25486 min 81.4
+ep 37.86 step 38200 mt 2.901 cls 0.037 lat -11.661 lr 1.62e-04 tok/s 25385 min 81.7
+ep 37.96 step 38300 mt 2.927 cls 0.037 lat -13.182 lr 1.62e-04 tok/s 25605 min 81.9
+== epoch 38 step 38342 valid_nll 1.801 ppl 6.1
+ep 38.06 step 38400 mt 1.666 cls 0.021 lat -6.598 lr 1.61e-04 tok/s 25531 min 82.1
+ep 38.16 step 38500 mt 2.932 cls 0.030 lat -14.337 lr 1.61e-04 tok/s 25605 min 82.3
+ep 38.25 step 38600 mt 2.917 cls 0.089 lat -13.095 lr 1.61e-04 tok/s 25587 min 82.5
+ep 38.35 step 38700 mt 2.912 cls 0.021 lat -12.788 lr 1.61e-04 tok/s 25748 min 82.7
+ep 38.45 step 38800 mt 2.909 cls 0.042 lat -12.908 lr 1.61e-04 tok/s 25547 min 82.9
+ep 38.55 step 38900 mt 2.918 cls 0.032 lat -12.714 lr 1.60e-04 tok/s 25490 min 83.1
+ep 38.65 step 39000 mt 2.940 cls 0.053 lat -13.510 lr 1.60e-04 tok/s 25782 min 83.4
+ep 38.75 step 39100 mt 2.899 cls 0.052 lat -13.211 lr 1.60e-04 tok/s 25627 min 83.6
+ep 38.85 step 39200 mt 2.914 cls 0.089 lat -12.482 lr 1.60e-04 tok/s 25479 min 83.8
+ep 38.95 step 39300 mt 2.954 cls 0.037 lat -13.839 lr 1.60e-04 tok/s 25653 min 84.0
+== epoch 39 step 39351 valid_nll 1.798 ppl 6.0
+ep 39.05 step 39400 mt 1.435 cls 0.026 lat -6.609 lr 1.59e-04 tok/s 26006 min 84.2
+ep 39.15 step 39500 mt 2.852 cls 0.079 lat -11.610 lr 1.59e-04 tok/s 25327 min 84.4
+ep 39.25 step 39600 mt 2.895 cls 0.033 lat -12.858 lr 1.59e-04 tok/s 25301 min 84.6
+ep 39.34 step 39700 mt 2.922 cls 0.028 lat -14.115 lr 1.59e-04 tok/s 25652 min 84.8
+ep 39.44 step 39800 mt 2.899 cls 0.020 lat -12.136 lr 1.59e-04 tok/s 25564 min 85.1
+ep 39.54 step 39900 mt 2.914 cls 0.027 lat -12.738 lr 1.58e-04 tok/s 24946 min 85.3
+ep 39.64 step 40000 mt 2.909 cls 0.046 lat -12.461 lr 1.58e-04 tok/s 25708 min 85.5
+ep 39.74 step 40100 mt 2.925 cls 0.061 lat -13.446 lr 1.58e-04 tok/s 25460 min 85.7
+ep 39.84 step 40200 mt 2.954 cls 0.045 lat -13.924 lr 1.58e-04 tok/s 25902 min 85.9
+ep 39.94 step 40300 mt 2.943 cls 0.040 lat -14.086 lr 1.58e-04 tok/s 25555 min 86.1
+== epoch 40 step 40360 valid_nll 1.800 ppl 6.1
+ep 40.04 step 40400 mt 1.171 cls 0.006 lat -5.887 lr 1.57e-04 tok/s 25657 min 86.3
+ep 40.14 step 40500 mt 2.882 cls 0.025 lat -11.556 lr 1.57e-04 tok/s 25800 min 86.6
+ep 40.24 step 40600 mt 2.888 cls 0.048 lat -12.540 lr 1.57e-04 tok/s 25632 min 86.8
+ep 40.34 step 40700 mt 2.915 cls 0.047 lat -13.727 lr 1.57e-04 tok/s 25877 min 87.0
+ep 40.44 step 40800 mt 2.910 cls 0.027 lat -13.216 lr 1.57e-04 tok/s 25690 min 87.2
+ep 40.53 step 40900 mt 2.940 cls 0.040 lat -13.711 lr 1.56e-04 tok/s 25571 min 87.4
+ep 40.63 step 41000 mt 2.900 cls 0.039 lat -12.911 lr 1.56e-04 tok/s 25486 min 87.6
+ep 40.73 step 41100 mt 2.938 cls 0.059 lat -14.110 lr 1.56e-04 tok/s 25732 min 87.8
+ep 40.83 step 41200 mt 2.884 cls 0.039 lat -12.078 lr 1.56e-04 tok/s 25535 min 88.0
+ep 40.93 step 41300 mt 2.897 cls 0.040 lat -13.158 lr 1.56e-04 tok/s 25336 min 88.2
+== epoch 41 step 41369 valid_nll 1.801 ppl 6.1
+ep 41.03 step 41400 mt 0.892 cls 0.023 lat -4.088 lr 1.55e-04 tok/s 25394 min 88.5
+ep 41.13 step 41500 mt 2.876 cls 0.038 lat -13.701 lr 1.55e-04 tok/s 25316 min 88.7
+ep 41.23 step 41600 mt 2.920 cls 0.055 lat -13.333 lr 1.55e-04 tok/s 26192 min 88.9
+ep 41.33 step 41700 mt 2.940 cls 0.065 lat -14.096 lr 1.55e-04 tok/s 25969 min 89.1
+ep 41.43 step 41800 mt 2.897 cls 0.064 lat -13.531 lr 1.55e-04 tok/s 25394 min 89.3
+ep 41.53 step 41900 mt 2.910 cls 0.043 lat -13.358 lr 1.54e-04 tok/s 25417 min 89.5
+ep 41.62 step 42000 mt 2.910 cls 0.050 lat -13.182 lr 1.54e-04 tok/s 25777 min 89.7
+ep 41.72 step 42100 mt 2.910 cls 0.033 lat -12.607 lr 1.54e-04 tok/s 25201 min 90.0
+ep 41.82 step 42200 mt 2.910 cls 0.027 lat -12.998 lr 1.54e-04 tok/s 25231 min 90.2
+ep 41.92 step 42300 mt 2.876 cls 0.049 lat -11.738 lr 1.54e-04 tok/s 24675 min 90.4
+== epoch 42 step 42378 valid_nll 1.789 ppl 6.0
+ep 42.02 step 42400 mt 0.638 cls 0.014 lat -2.703 lr 1.54e-04 tok/s 25872 min 90.6
+ep 42.12 step 42500 mt 2.876 cls 0.031 lat -12.789 lr 1.53e-04 tok/s 25516 min 90.8
+ep 42.22 step 42600 mt 2.888 cls 0.033 lat -12.187 lr 1.53e-04 tok/s 25493 min 91.0
+ep 42.32 step 42700 mt 2.859 cls 0.009 lat -12.508 lr 1.53e-04 tok/s 25090 min 91.3
+ep 42.42 step 42800 mt 2.868 cls 0.023 lat -12.148 lr 1.53e-04 tok/s 25220 min 91.5
+ep 42.52 step 42900 mt 2.920 cls 0.055 lat -14.564 lr 1.53e-04 tok/s 25424 min 91.7
+ep 42.62 step 43000 mt 2.901 cls 0.046 lat -12.586 lr 1.52e-04 tok/s 25427 min 91.9
+ep 42.71 step 43100 mt 2.919 cls 0.038 lat -13.410 lr 1.52e-04 tok/s 25490 min 92.1
+ep 42.81 step 43200 mt 2.912 cls 0.048 lat -13.523 lr 1.52e-04 tok/s 25424 min 92.3
+ep 42.91 step 43300 mt 2.929 cls 0.033 lat -13.722 lr 1.52e-04 tok/s 25480 min 92.5
+== epoch 43 step 43387 valid_nll 1.788 ppl 6.0
+ep 43.01 step 43400 mt 0.379 cls 0.006 lat -1.850 lr 1.52e-04 tok/s 25810 min 92.8
+ep 43.11 step 43500 mt 2.916 cls 0.113 lat -14.619 lr 1.52e-04 tok/s 25441 min 93.0
+ep 43.21 step 43600 mt 2.891 cls 0.044 lat -12.989 lr 1.51e-04 tok/s 25413 min 93.2
+ep 43.31 step 43700 mt 2.886 cls 0.030 lat -12.174 lr 1.51e-04 tok/s 25446 min 93.4
+ep 43.41 step 43800 mt 2.897 cls 0.070 lat -13.356 lr 1.51e-04 tok/s 25779 min 93.6
+ep 43.51 step 43900 mt 2.871 cls 0.049 lat -12.631 lr 1.51e-04 tok/s 25101 min 93.8
+ep 43.61 step 44000 mt 2.874 cls 0.067 lat -12.381 lr 1.51e-04 tok/s 25130 min 94.0
+ep 43.71 step 44100 mt 2.870 cls 0.032 lat -12.563 lr 1.51e-04 tok/s 25201 min 94.3
+ep 43.80 step 44200 mt 2.904 cls 0.052 lat -13.433 lr 1.50e-04 tok/s 25705 min 94.5
+ep 43.90 step 44300 mt 2.917 cls 0.013 lat -13.128 lr 1.50e-04 tok/s 25682 min 94.7
+== epoch 44 step 44396 valid_nll 1.785 ppl 6.0
+ep 44.00 step 44400 mt 0.113 cls 0.000 lat -0.438 lr 1.50e-04 tok/s 26182 min 94.9
+ep 44.10 step 44500 mt 2.889 cls 0.022 lat -12.950 lr 1.50e-04 tok/s 25733 min 95.1
+ep 44.20 step 44600 mt 2.877 cls 0.018 lat -12.679 lr 1.50e-04 tok/s 25084 min 95.3
+ep 44.30 step 44700 mt 2.910 cls 0.036 lat -13.843 lr 1.50e-04 tok/s 26087 min 95.5
+ep 44.40 step 44800 mt 2.870 cls 0.037 lat -12.316 lr 1.49e-04 tok/s 25183 min 95.7
+ep 44.50 step 44900 mt 2.863 cls 0.018 lat -11.792 lr 1.49e-04 tok/s 25351 min 96.0
+ep 44.60 step 45000 mt 2.898 cls 0.100 lat -13.993 lr 1.49e-04 tok/s 25272 min 96.2
+ep 44.70 step 45100 mt 2.932 cls 0.065 lat -15.123 lr 1.49e-04 tok/s 25828 min 96.4
+ep 44.80 step 45200 mt 2.878 cls 0.024 lat -12.908 lr 1.49e-04 tok/s 25439 min 96.6
+ep 44.89 step 45300 mt 2.895 cls 0.031 lat -12.629 lr 1.49e-04 tok/s 25839 min 96.8
+ep 44.99 step 45400 mt 2.890 cls 0.027 lat -13.150 lr 1.48e-04 tok/s 25558 min 97.0
+== epoch 45 step 45405 valid_nll 1.781 ppl 5.9
+ep 45.09 step 45500 mt 2.720 cls 0.098 lat -12.068 lr 1.48e-04 tok/s 25347 min 97.2
+ep 45.19 step 45600 mt 2.864 cls 0.026 lat -12.535 lr 1.48e-04 tok/s 25664 min 97.4
+ep 45.29 step 45700 mt 2.847 cls 0.059 lat -12.415 lr 1.48e-04 tok/s 25561 min 97.7
+ep 45.39 step 45800 mt 2.913 cls 0.042 lat -14.958 lr 1.48e-04 tok/s 25945 min 97.9
+ep 45.49 step 45900 mt 2.879 cls 0.023 lat -12.594 lr 1.48e-04 tok/s 25585 min 98.1
+ep 45.59 step 46000 mt 2.907 cls 0.055 lat -13.169 lr 1.47e-04 tok/s 26029 min 98.3
+ep 45.69 step 46100 mt 2.909 cls 0.039 lat -14.145 lr 1.47e-04 tok/s 25570 min 98.5
+ep 45.79 step 46200 mt 2.908 cls 0.028 lat -12.999 lr 1.47e-04 tok/s 26044 min 98.7
+ep 45.89 step 46300 mt 2.865 cls 0.046 lat -12.746 lr 1.47e-04 tok/s 25447 min 98.9
+ep 45.99 step 46400 mt 2.895 cls 0.016 lat -13.385 lr 1.47e-04 tok/s 25676 min 99.1
+== epoch 46 step 46414 valid_nll 1.789 ppl 6.0
+ep 46.08 step 46500 mt 2.454 cls 0.026 lat -10.895 lr 1.47e-04 tok/s 25660 min 99.4
+ep 46.18 step 46600 mt 2.862 cls 0.052 lat -13.088 lr 1.46e-04 tok/s 25479 min 99.6
+ep 46.28 step 46700 mt 2.880 cls 0.021 lat -13.416 lr 1.46e-04 tok/s 25699 min 99.8
+ep 46.38 step 46800 mt 2.894 cls 0.041 lat -13.816 lr 1.46e-04 tok/s 25578 min 100.0
+ep 46.48 step 46900 mt 2.902 cls 0.052 lat -13.705 lr 1.46e-04 tok/s 25918 min 100.2
+ep 46.58 step 47000 mt 2.869 cls 0.025 lat -12.306 lr 1.46e-04 tok/s 25127 min 100.4
+ep 46.68 step 47100 mt 2.880 cls 0.057 lat -13.573 lr 1.46e-04 tok/s 25571 min 100.6
+ep 46.78 step 47200 mt 2.871 cls 0.021 lat -11.961 lr 1.46e-04 tok/s 25524 min 100.8
+ep 46.88 step 47300 mt 2.911 cls 0.043 lat -14.168 lr 1.45e-04 tok/s 26018 min 101.1
+ep 46.98 step 47400 mt 2.854 cls 0.036 lat -12.511 lr 1.45e-04 tok/s 25417 min 101.3
+== epoch 47 step 47423 valid_nll 1.779 ppl 5.9
+ep 47.08 step 47500 mt 2.231 cls 0.048 lat -11.513 lr 1.45e-04 tok/s 25823 min 101.5
+ep 47.17 step 47600 mt 2.877 cls 0.032 lat -13.572 lr 1.45e-04 tok/s 25712 min 101.7
+ep 47.27 step 47700 mt 2.872 cls 0.070 lat -13.490 lr 1.45e-04 tok/s 25537 min 101.9
+ep 47.37 step 47800 mt 2.885 cls 0.040 lat -13.114 lr 1.45e-04 tok/s 25684 min 102.1
+ep 47.47 step 47900 mt 2.884 cls 0.048 lat -12.850 lr 1.44e-04 tok/s 25745 min 102.3
+ep 47.57 step 48000 mt 2.831 cls 0.007 lat -12.037 lr 1.44e-04 tok/s 25234 min 102.5
+ep 47.67 step 48100 mt 2.872 cls 0.044 lat -12.253 lr 1.44e-04 tok/s 25544 min 102.8
+ep 47.77 step 48200 mt 2.895 cls 0.038 lat -13.749 lr 1.44e-04 tok/s 25691 min 103.0
+ep 47.87 step 48300 mt 2.888 cls 0.066 lat -13.396 lr 1.44e-04 tok/s 25767 min 103.2
+ep 47.97 step 48400 mt 2.862 cls 0.037 lat -11.519 lr 1.44e-04 tok/s 25674 min 103.4
+== epoch 48 step 48432 valid_nll 1.773 ppl 5.9
+ep 48.07 step 48500 mt 1.935 cls 0.025 lat -8.795 lr 1.44e-04 tok/s 25911 min 103.6
+ep 48.17 step 48600 mt 2.878 cls 0.030 lat -13.206 lr 1.43e-04 tok/s 25990 min 103.8
+ep 48.26 step 48700 mt 2.841 cls 0.036 lat -11.746 lr 1.43e-04 tok/s 25432 min 104.0
+ep 48.36 step 48800 mt 2.844 cls 0.058 lat -13.187 lr 1.43e-04 tok/s 25301 min 104.2
+ep 48.46 step 48900 mt 2.876 cls 0.056 lat -13.481 lr 1.43e-04 tok/s 25520 min 104.5
+ep 48.56 step 49000 mt 2.901 cls 0.034 lat -14.338 lr 1.43e-04 tok/s 25913 min 104.7
+ep 48.66 step 49100 mt 2.890 cls 0.031 lat -13.140 lr 1.43e-04 tok/s 25604 min 104.9
+ep 48.76 step 49200 mt 2.895 cls 0.063 lat -13.442 lr 1.43e-04 tok/s 25665 min 105.1
+ep 48.86 step 49300 mt 2.869 cls 0.033 lat -12.998 lr 1.42e-04 tok/s 25148 min 105.3
+ep 48.96 step 49400 mt 2.903 cls 0.071 lat -14.118 lr 1.42e-04 tok/s 25863 min 105.5
+== epoch 49 step 49441 valid_nll 1.777 ppl 5.9
+ep 49.06 step 49500 mt 1.694 cls 0.032 lat -7.658 lr 1.42e-04 tok/s 25948 min 105.7
+ep 49.16 step 49600 mt 2.835 cls 0.021 lat -11.731 lr 1.42e-04 tok/s 25620 min 106.0
+ep 49.26 step 49700 mt 2.850 cls 0.032 lat -13.229 lr 1.42e-04 tok/s 25609 min 106.2
+ep 49.35 step 49800 mt 2.823 cls 0.019 lat -12.013 lr 1.42e-04 tok/s 25296 min 106.4
+ep 49.45 step 49900 mt 2.836 cls 0.044 lat -12.165 lr 1.42e-04 tok/s 25252 min 106.6
+ep 49.55 step 50000 mt 2.891 cls 0.055 lat -13.691 lr 1.41e-04 tok/s 25834 min 106.8
+ep 49.65 step 50100 mt 2.897 cls 0.032 lat -14.104 lr 1.41e-04 tok/s 25920 min 107.0
+ep 49.75 step 50200 mt 2.921 cls 0.027 lat -15.051 lr 1.41e-04 tok/s 25880 min 107.2
+ep 49.85 step 50300 mt 2.884 cls 0.051 lat -13.962 lr 1.41e-04 tok/s 25546 min 107.4
+ep 49.95 step 50400 mt 2.887 cls 0.036 lat -12.824 lr 1.41e-04 tok/s 25634 min 107.6
+== epoch 49 step 50450 valid_nll 1.771 ppl 5.9
+saved runs/lares.pt steps 50450 minutes 107.8

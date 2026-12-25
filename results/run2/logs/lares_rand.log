@@ -1,0 +1,15 @@
+params 8.20M  vocab 10148  device cpu  resume step 0 (0.0 min)
+== epoch 1 step 72 valid_nll 2.386 ppl 10.9
+ep 1.38 step 100 mt 0.922 lat -3.316 lr 1.00e-04 tok/s 925 min 3.6
+== epoch 2 step 144 valid_nll 2.387 ppl 10.9
+ep 2.76 step 200 mt 1.822 lat -6.629 lr 1.00e-04 tok/s 996 min 7.0
+== epoch 2 step 216 valid_nll 2.379 ppl 10.8
+saved runs/lares_rand.pt steps 216 minutes 7.6
+D:\lares-repro\lares-repro\scripts\train.py:60: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  init = torch.load(a.init, map_location="cpu")
+params 21.24M  vocab 10148  device cuda  resume step 0 (0.0 min)
+== epoch 1 step 48 valid_nll 1.771 ppl 5.9
+== epoch 2 step 96 valid_nll 1.774 ppl 5.9
+ep 2.06 step 100 mt 0.105 lat -0.295 lr 1.00e-04 tok/s 25207 min 0.2
+== epoch 2 step 144 valid_nll 1.780 ppl 5.9
+saved runs/lares_rand.pt steps 144 minutes 0.4

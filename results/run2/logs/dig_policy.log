@@ -1,0 +1,24 @@
+D:\lares-repro\lares-repro\scripts\train_dig_policy.py:24: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(a.ckpt, map_location="cpu")
+step 200 mse 0.0566 mean_target 0.290 min 0.4
+step 400 mse 0.0528 mean_target 0.271 min 0.7
+step 600 mse 0.0531 mean_target 0.314 min 1.1
+step 800 mse 0.0527 mean_target 0.253 min 1.5
+step 1000 mse 0.0599 mean_target 0.255 min 1.8
+step 1200 mse 0.0519 mean_target 0.289 min 2.2
+step 1400 mse 0.0531 mean_target 0.272 min 2.6
+step 1600 mse 0.0554 mean_target 0.265 min 2.9
+step 1800 mse 0.0541 mean_target 0.272 min 3.3
+step 2000 mse 0.0584 mean_target 0.304 min 3.7
+step 2200 mse 0.0578 mean_target 0.252 min 4.0
+step 2400 mse 0.0491 mean_target 0.269 min 4.4
+step 2600 mse 0.0531 mean_target 0.281 min 4.8
+step 2800 mse 0.0441 mean_target 0.260 min 5.1
+step 3000 mse 0.0441 mean_target 0.282 min 5.5
+step 3200 mse 0.0503 mean_target 0.301 min 5.9
+step 3400 mse 0.0418 mean_target 0.244 min 6.2
+step 3600 mse 0.0493 mean_target 0.284 min 6.6
+step 3800 mse 0.0476 mean_target 0.277 min 7.0
+step 4000 mse 0.0516 mean_target 0.295 min 7.3
+valid mse 0.0507
+saved runs/dig_policy.pt

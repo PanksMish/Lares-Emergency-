@@ -1,0 +1,15 @@
+params 8.20M  vocab 10148  device cpu  resume step 0 (0.0 min)
+ep 0.06 step 100 mt 3.449 lr 3.00e-04 tok/s 1109 min 3.5
+ep 0.13 step 200 mt 3.421 lr 3.00e-04 tok/s 1098 min 7.0
+ep 0.19 step 300 mt 3.446 lr 3.00e-04 tok/s 1121 min 10.5
+ep 0.26 step 400 mt 3.461 lr 3.00e-04 tok/s 1091 min 14.1
+ep 0.32 step 500 mt 3.505 lr 3.00e-04 tok/s 1127 min 17.5
+ep 0.39 step 600 mt 3.438 lr 3.00e-04 tok/s 1149 min 20.9
+ep 0.45 step 700 mt 3.445 lr 3.00e-04 tok/s 1049 min 24.6
+ep 0.52 step 800 mt 3.444 lr 3.00e-04 tok/s 1087 min 28.2
+ep 0.58 step 900 mt 3.387 lr 3.00e-04 tok/s 1066 min 31.8
+ep 0.65 step 1000 mt 3.370 lr 3.00e-04 tok/s 1024 min 35.6
+ep 0.72 step 1100 mt 3.402 lr 3.00e-04 tok/s 1022 min 39.4
+ep 0.78 step 1200 mt 3.330 lr 3.00e-04 tok/s 1075 min 43.0
+== epoch 0 step 1250 valid_nll 2.350 ppl 10.5
+saved runs/full.pt steps 1250 minutes 45.1

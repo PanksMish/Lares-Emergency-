@@ -1,0 +1,12 @@
+{
+ "python": "3.10.21",
+ "os": "Windows-10-10.0.26300-SP0",
+ "torch": "2.5.1+cu121",
+ "sacrebleu": "2.6.0",
+ "nltk": "3.10.4",
+ "comet": "2.2.7",
+ "cuda": "12.1",
+ "gpu": "NVIDIA GeForce RTX 3060",
+ "cpu": "AMD Ryzen 9 5900X 12-Core Processor",
+ "comet_model": "Unbabel/wmt22-comet-da"
+}
